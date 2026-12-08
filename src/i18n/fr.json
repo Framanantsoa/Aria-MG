@@ -1,0 +1,243 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "solution": "Solutions",
+    "realisations": "Réalisations",
+    "about": "À propos",
+    "faq": "FAQ",
+    "homeAria": "ARIA — Accueil",
+    "menu": "Menu"
+  },
+  "seeMore": "Voir plus",
+  "placeholder": {
+    "underConstruction": "Page en cours de construction."
+  },
+  "theme": {
+    "switchToLight": "Passer en thème clair",
+    "switchToDark": "Passer en thème sombre"
+  },
+  "heroBadge": "ARIA — Agence digitale",
+  "homeTitle": "Nous concevons vos solutions digitales sur mesure",
+  "homeSubtitle": "Développement web, applications métiers, branding et intelligence artificielle.",
+  "whyAriaTitle": "Pourquoi ARIA",
+  "whyAriaDesc": "Nous réunissons développement, design, marketing et intelligence artificielle sous un même toit afin de vous éviter de multiplier les prestataires.",
+  "servicesTitle": "Nos services",
+  "servicesDesc": "Quatre domaines d'expertise pour couvrir l'ensemble de votre présence digitale.",
+  "methodTitle": "Notre méthode",
+  "methodDesc": "Cinq étapes claires, du premier échange à l'amélioration continue de vos résultats.",
+  "selectedProjectsTitle": "Projets sélectionnés",
+  "selectedProjectsDesc": "Des projets concrets, conçus avec ambition et attention aux détails. Découvrez quelques collaborations récentes.",
+  "visitSite": "Voir le site",
+  "retry": "Réessayer",
+  "statusDone": "Terminé",
+  "statusProgress": "En cours",
+  "error": "Impossible de charger les projets",
+  "footer": "ARIA — Accompagnement Digital. Tous droits réservés.",
+  "chat": {
+    "title": "ARIA Assistant",
+    "greeting": "Bonjour ! Je suis l'assistant d'ARIA. Je peux vous renseigner sur nos services, nos tarifs, notre méthode ou vous orienter vers un devis. Comment puis-je vous aider ?",
+    "placeholder": "Écrire un message...",
+    "send": "Envoyer",
+    "close": "Fermer le chat",
+    "openDark": "Ouvrir la discussion",
+    "openLight": "Ouvrir la discussion",
+    "buttonDark": "Discuter avec ARIA",
+    "buttonLight": "Discuter avec ARIA",
+    "typing": "L'assistant écrit...",
+    "errorReply": "Désolé, impossible de joindre l'assistant pour le moment. Réessayez ou passez par la page contact."
+  },
+  "legal": {
+    "title": "Informations légales",
+    "notices": "Mentions légales",
+    "privacy": "Confidentialité",
+    "terms": "Conditions générales"
+  },
+  "footerSection": {
+    "logoAlt": "ARIA",
+    "tagline": "Agence digitale — Développement web, branding, marketing & solutions IA",
+    "servicesTitle": "Nos services",
+    "servicesList": {
+      "webMobile": "Développement Web & Mobile",
+      "branding": "Branding & Design Graphique",
+      "marketing": "Marketing Digital & Réseaux Sociaux",
+      "aiAutomation": "Solutions Entreprises (IA & Automatisation)"
+    },
+    "contactsTitle": "Nos contacts",
+    "emailLabel": "Email",
+    "phonesLabel": "Téléphones",
+    "addressLabel": "Adresse",
+    "addressValue": "Madagascar"
+  },
+  "ourServiceTitle": "Nos services",
+  "ourServiceDesc": "Quatre domaines d'expertise pour couvrir l'ensemble de votre présence numérique.",
+  "about": {
+    "aboutUsTitle": "À propos de nous",
+    "aboutUsDesc": "Votre partenaire digital de confiance",
+    "missionTitle": "Notre mission",
+    "missionDesc": "Rendre le digital accessible et performant pour chaque entreprise, en combinant expertise technique, créativité et intelligence artificielle.",
+    "visionTitle": "Notre vision",
+    "visionDesc": "Devenir la référence de l'accompagnement digital à Madagascar, reconnue pour la qualité de ses livrables et la proximité de son équipe.",
+    "teamTitle": "Notre équipe",
+    "teamSubtitle": "Des profils complémentaires réunis autour de vos projets.",
+    "teamLocation": "Antsirabe, Madagascar",
+    "teamBadge": "25 talents",
+    "teamMotto": "25 talents, une même ambition.",
+    "teamDesc": "Une équipe de 25 talents expérimentés travaillant en collaboration : développeurs, designers, marketeurs et spécialistes IA.",
+    "teamImageAlt": "L'équipe ARIA à Antsirabe, Madagascar",
+    "talkToTeam": "Parler à l'équipe",
+    "valuesTitle": "Nos valeurs",
+    "valuesDesc": "Les principes qui guident chacun de nos accompagnements au quotidien.",
+    "values": {
+      "creativity": "Créativité",
+      "excellence": "Exigence",
+      "proximity": "Proximité",
+      "innovation": "Innovation",
+      "transparency": "Transparence",
+      "commitment": "Engagement"
+    },
+    "ctaTitle": "Prêt à transformer votre vision en réalité ?",
+    "ctaQuote": "Demander un devis",
+    "ctaContact": "Nous contacter"
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "pageDesc": "Parlons de votre projet digital : coordonnées directes, WhatsApp et formulaire de message.",
+    "whatsappButton": "Discuter sur WhatsApp",
+    "whatsappPrefill": "Bonjour ARIA, je souhaiterais échanger au sujet d'un projet.",
+    "info": {
+      "heading": "Nos coordonnées",
+      "subheading": "Retrouvez nos canaux directs pour échanger avec notre équipe.",
+      "emailLabel": "Email",
+      "phoneLabel": "Téléphone",
+      "addressLabel": "Adresse",
+      "addressValue": "Antsirabe, Madagascar",
+      "hoursLabel": "Horaires",
+      "hoursValue": "Lundi au vendredi — 8h00 à 17h00"
+    },
+    "form": {
+      "heading": "Envoyer un message",
+      "subheading": "Remplissez ce formulaire et nous vous répondrons rapidement.",
+      "name": "Nom",
+      "namePlaceholder": "Votre nom complet",
+      "company": "Entreprise",
+      "companyPlaceholder": "Nom de votre entreprise",
+      "email": "Email",
+      "emailPlaceholder": "vous{'@'}exemple.com",
+      "country": "Pays",
+      "countryPlaceholder": "Ex. Madagascar, France...",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+261 ...",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez votre besoin ou votre projet...",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "successMessage": "Votre message a bien été envoyé. Notre équipe vous répondra dès que possible.",
+      "requiredError": "Veuillez renseigner votre nom, votre email et votre message.",
+      "submitError": "Une erreur est survenue lors de l'envoi. Veuillez réessayer."
+    }
+  },
+  "faqPage": {
+    "pageTitle": "Foire aux questions",
+    "pageDesc": "Retrouvez les réponses aux questions fréquentes sur nos services, devis, tarifs et méthodes de travail.",
+    "askQuestion": "Poser une question",
+    "stillHaveQuestions": "Vous avez d'autres questions ?",
+    "stillHaveQuestionsDesc": "Écrivez-nous directement et notre équipe vous répondra rapidement."
+  },
+  "termsPage": {
+    "pageTitle": "Conditions générales",
+    "pageDesc": "Conditions régissant l'utilisation du site aria-mg.com et les prestations proposées par ARIA.",
+    "summaryLabel": "Sommaire des conditions générales",
+    "questionTitle": "Une question sur nos conditions ?",
+    "questionDesc": "Contactez notre équipe pour toute précision avant le démarrage de votre projet.",
+    "items": {
+      "purpose": {
+        "title": "Objet",
+        "body": "Les présentes conditions régissent l'utilisation du site aria-mg.com et les prestations proposées par ARIA. Toute commande implique l'acceptation sans réserve des présentes conditions."
+      },
+      "servicesPricing": {
+        "title": "Prestations et tarifs",
+        "body": "Les prestations sont décrites dans nos offres de service. Les tarifs sont établis sur devis, en fonction du périmètre, du volume et des délais convenus. Un devis détaillé est remis avant tout démarrage de projet."
+      },
+      "deliveryTimes": {
+        "title": "Délais de livraison",
+        "body": "Les délais indiqués sont donnés à titre estimatif et courent à compter de la validation du devis et de la réception des éléments nécessaires au projet (contenu, accès, validations)."
+      },
+      "intellectualProperty": {
+        "title": "Propriété intellectuelle",
+        "body": "Les droits de propriété intellectuelle des livrables sont transférés au client après paiement intégral. ARIA se réserve le droit de présenter le projet dans son portfolio, sauf clause contraire."
+      },
+      "liability": {
+        "title": "Limitation de responsabilité",
+        "body": "ARIA ne saurait être tenue responsable des dommages indirects résultant de l'utilisation du site ou des livrables, notamment en cas d'interruption de service imputable à un tiers."
+      }
+    }
+  },
+  "privacyPage": {
+    "pageTitle": "Politique de confidentialité",
+    "pageDesc": "Comment ARIA collecte, utilise, conserve et protège vos données personnelles sur aria-mg.com.",
+    "summaryLabel": "Sommaire de la politique de confidentialité",
+    "questionTitle": "Une question sur ces informations ?",
+    "questionDesc": "Contactez notre équipe pour toute demande relative à vos informations ou à vos droits.",
+    "items": {
+      "collectedData": {
+        "title": "Données collectées",
+        "body": "Nous collectons uniquement les données que vous nous fournissez volontairement via les formulaires de contact et de devis : nom, entreprise, email, téléphone, pays, ainsi que le contenu de votre message."
+      },
+      "useOfData": {
+        "title": "Utilisation des données",
+        "body": "Ces données sont utilisées uniquement pour répondre à votre demande, établir un devis et assurer le suivi de la relation commerciale. Elles ne sont ni vendues ni partagées avec des tiers à des fins de prospection."
+      },
+      "retention": {
+        "title": "Conservation",
+        "body": "Les données sont conservées pendant la durée nécessaire au traitement de votre demande, puis archivées conformément aux obligations légales en vigueur."
+      },
+      "yourRights": {
+        "title": "Vos droits",
+        "body": "Vous disposez d'un droit d'accès, de rectification et de suppression de vos données. Pour exercer ces droits, écrivez-nous à aria.madacom{'@'}gmail.com."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "Ce site utilise uniquement des cookies techniques nécessaires à son fonctionnement (préférences d'affichage, langue). Aucun cookie publicitaire ou de suivi tiers n'est déposé sans votre consentement."
+      }
+    }
+  },
+  "legalNoticePage": {
+    "pageTitle": "Mentions légales",
+    "pageDesc": "Informations légales relatives à l'éditeur du site aria-mg.com, à l'hébergement, à la propriété intellectuelle et à la responsabilité.",
+    "summaryLabel": "Sommaire des mentions légales",
+    "questionTitle": "Besoin d'une information complémentaire ?",
+    "questionDesc": "Contactez directement notre équipe pour toute question juridique ou administrative.",
+    "items": {
+      "publisher": {
+        "title": "Éditeur du site",
+        "name": "ARIA — Accompagnement Digital",
+        "websiteLabel": "Site",
+        "emailLabel": "Email",
+        "phoneLabel": "Téléphone",
+        "addressLabel": "Adresse",
+        "addressValue": "Madagascar"
+      },
+      "hosting": {
+        "title": "Hébergement",
+        "body": "Le site est hébergé par un prestataire d'infogérance. Pour toute question relative à l'hébergement, contactez-nous à l'adresse indiquée ci-dessus."
+      },
+      "intellectualProperty": {
+        "title": "Propriété intellectuelle",
+        "body": "L'ensemble des contenus de ce site (textes, logos, images, graphismes, vidéos) est la propriété exclusive d'ARIA ou de ses partenaires. Toute reproduction, même partielle, est interdite sans autorisation préalable."
+      },
+      "liability": {
+        "title": "Responsabilité",
+        "body": "ARIA s'efforce d'assurer l'exactitude des informations publiées sur ce site, sans pouvoir garantir l'absence d'erreurs ou d'omissions. Les informations sont fournies à titre indicatif et ne constituent pas un engagement contractuel."
+      }
+    }
+  },
+  "projectsPage": {
+    "pageTitle": "Réalisations",
+    "pageDesc": "Découvrez nos projets livrés et en cours en développement web & mobile, branding, marketing digital et solutions entreprise.",
+    "totalLabel": "{count} projet(s) au total",
+    "empty": "Aucun projet disponible pour le moment.",
+    "paginationLabel": "Pagination des projets",
+    "prev": "Précédent",
+    "next": "Suivant"
+  }
+}

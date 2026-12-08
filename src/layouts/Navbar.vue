@@ -1,0 +1,156 @@
+<script setup>
+import { RouterLink } from 'vue-router';
+import { useI18n } from 'vue-i18n';
+import { Menu, Sun, Moon } from '@lucide/vue';
+
+defineProps({
+  isDarkTheme: {
+    type: Boolean,
+    required: true,
+  },
+});
+
+const emit = defineEmits(['toggle-theme']);
+
+const { t, locale } = useI18n();
+
+const navItems = [
+  { key: 'nav.home', to: '/' },
+  { key: 'nav.solution', to: '/solutions' },
+  { key: 'nav.realisations', to: '/realisations' },
+  { key: 'nav.about', to: '/a-propos' },
+  { key: 'nav.faq', to: '/faq' },
+];
+
+function setLocale(nextLocale) {
+  locale.value = nextLocale;
+}
+</script>
+
+<template>
+  <header
+    class="sticky top-0 z-40 w-full backdrop-blur border-b transition-colors duration-200"
+    :class="
+      isDarkTheme
+        ? 'bg-[#100906]/95 border-[#24150f] text-[#f5efe9]'
+        : 'bg-[#e6d5c8]/95 border-[#cbb3a1] text-[#24150f]'
+    "
+  >
+    <div class="navbar w-full max-w-none h-24 min-h-24 px-4 sm:px-6 lg:px-10">
+      <!-- Logo à gauche -->
+      <div class="navbar-start">
+        <RouterLink
+          to="/"
+          :aria-label="t('nav.homeAria')"
+          class="inline-flex items-center justify-center rounded-2xl px-2.5 py-1.5 transition-colors duration-200 border-0 outline-none ring-0 shadow-none focus:outline-none focus-visible:outline-none select-none shrink-0"
+          :class="isDarkTheme ? 'bg-[#100906]' : 'bg-[#2a1810]'"
+        >
+          <img
+            src="/aria-logo.webp"
+            alt="ARIA"
+            class="h-12 sm:h-14 lg:h-18 w-auto max-w-none object-contain border-0 outline-none shadow-none bg-transparent block"
+          />
+        </RouterLink>
+      </div>
+
+      <!-- Liens desktop au centre -->
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 gap-2 text-base items-center">
+          <li v-for="item in navItems" :key="item.to">
+            <RouterLink
+              :to="item.to"
+              class="rounded-full px-4 py-2 transition-colors hover:bg-[#f97316]/20"
+              active-class="!bg-[#f97316] !text-white font-semibold rounded-full"
+            >
+              {{ t(item.key) }}
+            </RouterLink>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Thème + Drapeaux + Menu sandwich à droite -->
+      <div class="navbar-end gap-2 sm:gap-3">
+        <button
+          type="button"
+          class="btn btn-ghost btn-circle border-0 shadow-none"
+          :class="isDarkTheme ? 'text-[#f5efe9] hover:bg-[#1e120c]' : 'text-[#24150f] hover:bg-[#d7c2b2]'"
+          :aria-label="isDarkTheme ? t('theme.switchToLight') : t('theme.switchToDark')"
+          @click="emit('toggle-theme')"
+        >
+          <Sun v-if="isDarkTheme" class="w-5 h-5" />
+          <Moon v-else class="w-5 h-5" />
+        </button>
+
+        <div
+          class="join rounded-lg overflow-hidden border"
+          :class="isDarkTheme ? 'border-[#2b1912] bg-[#160d09]' : 'border-[#cbb3a1] bg-[#ede0d6]'"
+        >
+          <button
+            type="button"
+            aria-label="Français"
+            title="Français"
+            class="btn btn-sm join-item px-2.5 border-0 shadow-none text-base leading-none"
+            :class="
+              locale === 'fr'
+                ? 'bg-[#f97316] text-white hover:bg-[#ea580c]'
+                : isDarkTheme
+                  ? 'btn-ghost text-[#f5efe9] hover:bg-[#1e120c]'
+                  : 'btn-ghost text-[#24150f] hover:bg-[#d7c2b2]'
+            "
+            @click="setLocale('fr')"
+          >
+            <span aria-hidden="true">🇫🇷</span>
+          </button>
+          <button
+            type="button"
+            aria-label="English"
+            title="English"
+            class="btn btn-sm join-item px-2.5 border-0 shadow-none text-base leading-none"
+            :class="
+              locale === 'en'
+                ? 'bg-[#f97316] text-white hover:bg-[#ea580c]'
+                : isDarkTheme
+                  ? 'btn-ghost text-[#f5efe9] hover:bg-[#1e120c]'
+                  : 'btn-ghost text-[#24150f] hover:bg-[#d7c2b2]'
+            "
+            @click="setLocale('en')"
+          >
+            <span aria-hidden="true">🇬🇧</span>
+          </button>
+        </div>
+
+        <!-- Menu burger mobile à droite -->
+        <div class="dropdown dropdown-end lg:hidden">
+          <div
+            tabindex="0"
+            role="button"
+            class="btn btn-ghost btn-square border-0 shadow-none"
+            :class="isDarkTheme ? 'text-[#f5efe9] hover:bg-[#1e120c]' : 'text-[#24150f] hover:bg-[#d7c2b2]'"
+            :aria-label="t('nav.menu')"
+          >
+            <Menu class="w-6 h-6" />
+          </div>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content rounded-box z-50 mt-3 w-56 p-2 shadow-lg border gap-1"
+            :class="
+              isDarkTheme
+                ? 'bg-[#160d09] text-[#f5efe9] border-[#24150f]'
+                : 'bg-[#ede0d6] text-[#24150f] border-[#cbb3a1]'
+            "
+          >
+            <li v-for="item in navItems" :key="item.to">
+              <RouterLink
+                :to="item.to"
+                class="rounded-2xl px-4 py-2 transition-colors hover:bg-[#f97316]/20"
+                active-class="!bg-[#f97316] !text-white font-semibold rounded-2xl"
+              >
+                {{ t(item.key) }}
+              </RouterLink>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+</template>

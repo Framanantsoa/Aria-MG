@@ -19,19 +19,13 @@
   "heroBadge": "ARIA — Agence digitale",
   "homeTitle": "Nous concevons vos solutions digitales sur mesure",
   "homeSubtitle": "Développement web, applications métiers, branding et intelligence artificielle.",
-  "whyAriaTitle": "Pourquoi ARIA",
-  "whyAriaDesc": "Nous réunissons développement, design, marketing et intelligence artificielle sous un même toit afin de vous éviter de multiplier les prestataires.",
-  "servicesTitle": "Nos services",
-  "servicesDesc": "Quatre domaines d'expertise pour couvrir l'ensemble de votre présence digitale.",
-  "methodTitle": "Notre méthode",
-  "methodDesc": "Cinq étapes claires, du premier échange à l'amélioration continue de vos résultats.",
   "selectedProjectsTitle": "Projets sélectionnés",
   "selectedProjectsDesc": "Des projets concrets, conçus avec ambition et attention aux détails. Découvrez quelques collaborations récentes.",
   "visitSite": "Voir le site",
   "retry": "Réessayer",
   "statusDone": "Terminé",
   "statusProgress": "En cours",
-  "error": "Impossible de charger les projets",
+  "error": "Impossible de charger les données",
   "footer": "ARIA — Accompagnement Digital. Tous droits réservés.",
   "chat": {
     "title": "ARIA Assistant",
@@ -137,7 +131,7 @@
     }
   },
   "faqPage": {
-    "pageTitle": "Foire aux questions",
+    "pageTitle": "Questions fréquentes",
     "pageDesc": "Retrouvez les réponses aux questions fréquentes sur nos services, devis, tarifs et méthodes de travail.",
     "askQuestion": "Poser une question",
     "stillHaveQuestions": "Vous avez d'autres questions ?",
@@ -239,5 +233,284 @@
     "paginationLabel": "Pagination des projets",
     "prev": "Précédent",
     "next": "Suivant"
+  },
+  "solutions": {
+    "switcherLabel": "Sélectionner une offre",
+    "discover": "Découvrir la solution",
+    "learnMore": "En savoir plus sur cette offre",
+    "ctaQuote": "Demander un devis",
+    "ctaProjects": "Voir toutes nos réalisations",
+    "tabs": {
+      "process": "Processus",
+      "details": "Outils & bénéfices"
+    },
+    "sections": {
+      "tools": "Outils & technologies",
+      "benefits": "Les bénéfices",
+      "examples": "Exemples de projets"
+    },
+    "items": {
+      "webMobile": {
+        "shortTitle": "Développement Web & Mobile",
+        "title": "Développement Web & Mobile",
+        "subtitle": "Des sites et applications modernes, rapides et pensés pour convertir.",
+        "highlights": [
+          "Site vitrine professionnel",
+          "Site e-commerce",
+          "Application web sur-mesure",
+          "Outil métier personnalisé"
+        ],
+        "overview": "Nous créons des solutions digitales performantes qui allient esthétique, fonctionnalité et expérience utilisateur. Chaque projet est conçu pour répondre spécifiquement à vos besoins métier tout en garantissant une performance optimale sur tous les appareils.",
+        "process": [
+          { "title": "Analyse & Stratégie", "description": "Compréhension approfondie de vos besoins et objectifs" },
+          { "title": "Design UX/UI", "description": "Création d'interfaces intuitives et engageantes" },
+          { "title": "Développement", "description": "Codage avec les technologies les plus récentes" },
+          { "title": "Tests & Optimisation", "description": "Assurance qualité et performances" },
+          { "title": "Déploiement", "description": "Mise en ligne et configuration" },
+          { "title": "Maintenance", "description": "Support continu et évolutions" }
+        ],
+        "benefits": [
+          "Temps de chargement ultra-rapide",
+          "Design responsive optimisé",
+          "SEO intégré dès la conception",
+          "Sécurité renforcée",
+          "Évolutivité garantie",
+          "Support technique 24/7"
+        ],
+        "examples": [
+          { "title": "Portail entreprise", "summary": "Solution complète avec gestion des employés" },
+          { "title": "E-commerce premium", "summary": "Plateforme avec paiement sécurisé" },
+          { "title": "Application mobile", "summary": "App iOS et Android synchronisée" }
+        ]
+      },
+      "brandingDesign": {
+        "shortTitle": "Branding & Design Graphique",
+        "title": "Branding & Design Graphique",
+        "subtitle": "Une identité visuelle forte pour une marque mémorable.",
+        "highlights": [
+          "Création ou refonte de logo",
+          "Charte graphique complète",
+          "Cartes de visite, plaquettes, affiches",
+          "Visuels pour réseaux sociaux"
+        ],
+        "overview": "Nous donnons vie à votre identité de marque à travers des designs distinctifs et cohérents. Notre approche créative associe stratégie marketing et design pour renforcer votre positionnement auprès de votre audience.",
+        "process": [
+          { "title": "Audit de Marque", "description": "Analyse de votre positionnement actuel" },
+          { "title": "Direction Artistique", "description": "Définition de l'univers visuel" },
+          { "title": "Création Logo", "description": "Design d'un symbole mémorable" },
+          { "title": "Charte Graphique", "description": "Développement de l'identité complète" },
+          { "title": "Applications", "description": "Adaptation sur tous supports" },
+          { "title": "Guide d'Utilisation", "description": "Manuel pour une utilisation cohérente" }
+        ],
+        "benefits": [
+          "Identité unique et mémorable",
+          "Cohérence sur tous supports",
+          "Adaptation à tous formats",
+          "Évolution dans le temps",
+          "Impact visuel immédiat",
+          "Renforcement de la notoriété"
+        ],
+        "examples": [
+          { "title": "Rebranding", "summary": "Rafraîchissement complet d'identité" },
+          { "title": "Identité Startup", "summary": "Création de A à Z pour lancement" },
+          { "title": "Packaging", "summary": "Design de produits physiques" }
+        ]
+      },
+      "digitalMarketing": {
+        "shortTitle": "Marketing Digital & Réseaux Sociaux",
+        "title": "Marketing Digital & Réseaux Sociaux",
+        "subtitle": "Plus de visibilité, plus de clients, moins de perte de temps.",
+        "highlights": [
+          "Gestion de réseaux sociaux",
+          "Création de contenu",
+          "Campagnes publicitaires",
+          "Stratégie digitale sur mesure"
+        ],
+        "overview": "Nous développons et exécutons des stratégies digitales qui génèrent des résultats mesurables. De la création de contenu engageant à l'optimisation des campagnes publicitaires, nous maximisons votre ROI digital.",
+        "process": [
+          { "title": "Audit Digital", "description": "Analyse complète de votre présence en ligne" },
+          { "title": "Stratégie Contenu", "description": "Planification éditoriale adaptée" },
+          { "title": "Création de Contenu", "description": "Production de contenus engageants" },
+          { "title": "Gestion Réseaux", "description": "Animation et communauté" },
+          { "title": "Campagnes Pub", "description": "Publicités ciblées et optimisées" },
+          { "title": "Analyse & Reporting", "description": "Suivi des performances et ajustements" }
+        ],
+        "benefits": [
+          "Visibilité accrue",
+          "Lead generation qualifiée",
+          "ROI mesurable",
+          "Communauté engagée",
+          "Contenu viral optimisé",
+          "Croissance organique"
+        ],
+        "examples": [
+          { "title": "Campagne LinkedIn", "summary": "Génération de leads B2B qualifiés" },
+          { "title": "Stratégie Instagram", "summary": "Développement de communauté" },
+          { "title": "Email Marketing", "summary": "Automation et personnalisation" }
+        ]
+      },
+      "enterpriseAi": {
+        "shortTitle": "Solutions IA & Automatisation",
+        "title": "Solutions Entreprises (IA & Automatisation)",
+        "subtitle": "Gagnez en efficacité grâce à des outils intelligents.",
+        "highlights": [
+          "Automatisation des processus",
+          "Outils internes & tableaux de bord",
+          "Intégration d'API et systèmes"
+        ],
+        "overview": "Nous concevons et implémentons des solutions d'intelligence artificielle et d'automatisation qui transforment vos processus métier. De la simple automatisation à l'IA générative avancée, nous optimisons votre productivité.",
+        "process": [
+          { "title": "Diagnostic Processus", "description": "Identification des points d'optimisation" },
+          { "title": "Conception Solution", "description": "Architecture technique de la solution" },
+          { "title": "Développement IA", "description": "Intégration des modèles d'IA" },
+          { "title": "Automatisation", "description": "Création des workflows automatisés" },
+          { "title": "Formation Équipe", "description": "Accompagnement à l'adoption" },
+          { "title": "Optimisation Continue", "description": "Amélioration basée sur les données" }
+        ],
+        "benefits": [
+          "Réduction des coûts opérationnels",
+          "Élimination des erreurs humaines",
+          "Gains de productivité 24/7",
+          "Décisions data-driven",
+          "Scalabilité automatique",
+          "Innovation continue"
+        ],
+        "examples": [
+          { "title": "Chatbot Support", "summary": "Assistance client automatisée 24/7" },
+          { "title": "Automatisation RH", "summary": "Gestion des processus recrutement" },
+          { "title": "Dashboard IA", "summary": "Tableaux de bord prédictifs" }
+        ]
+      }
+    }
+  },
+  "video": {
+    "play": "Lire la vidéo",
+    "pause": "Mettre la vidéo en pause"
+  },
+  "projectDetail": {
+    "fallbackTitle": "Détail du projet",
+    "backToProjects": "Retour aux réalisations",
+    "translating": "Traduction en cours...",
+    "notFound": "Ce projet est introuvable ou n’est plus publié.",
+    "overviewTitle": "Présentation du projet",
+    "objectiveTitle": "Objectif principal",
+    "challengeTitle": "Le défi",
+    "approachTitle": "Notre approche",
+    "goalsTitle": "Objectifs clés",
+    "solutionsTitle": "Solutions mises en œuvre",
+    "resultsTitle": "Résultats & bénéfices",
+    "metaTitle": "Fiche projet",
+    "clientLabel": "Client",
+    "statusLabel": "Statut",
+    "durationLabel": "Durée",
+    "servicesLabel": "Services",
+    "technologiesLabel": "Technologies",
+    "ctaTitle": "Un projet similaire en tête ?",
+    "ctaDesc": "Échangeons sur vos besoins pour concevoir une solution adaptée.",
+    "ctaButton": "Discuter de votre projet"
+  },
+  "homePage": {
+    "whyAria": {
+      "eyebrow": "POURQUOI ARIA",
+      "title": "Une agence, toutes vos expertises digitales",
+      "description": "Nous réunissons développement, design, marketing et intelligence artificielle sous un même toit pour vous éviter de multiplier les prestataires.",
+      "items": {
+        "multidisciplinaryTeam": {
+          "title": "Équipe pluridisciplinaire",
+          "description": "25 talents en développement, design, marketing et data qui travaillent ensemble sur votre projet."
+        },
+        "endToEndSupport": {
+          "title": "Accompagnement de A à Z",
+          "description": "De l'analyse initiale au suivi post-lancement : un seul interlocuteur du début à la fin."
+        },
+        "builtToConvert": {
+          "title": "Pensé pour convertir",
+          "description": "Des interfaces rapides, responsives et optimisées pour le référencement dès la conception."
+        },
+        "provenTechnologies": {
+          "title": "Technologies éprouvées",
+          "description": "React, Next.js, Node.js, TypeScript et les outils d'IA les plus adaptés à votre besoin."
+        },
+        "onTimeDelivery": {
+          "title": "Délais tenus",
+          "description": "Un planning clair dès le départ et des points réguliers pour ne jamais être dans le flou."
+        },
+        "fullTransparency": {
+          "title": "Transparence totale",
+          "description": "Devis détaillé, périmètre écrit, aucune surprise en cours de route."
+        }
+      }
+    },
+    "method": {
+      "eyebrow": "NOTRE MÉTHODE",
+      "title": "Un process simple et transparent",
+      "description": "Cinq étapes claires, du premier échange à l'amélioration continue de vos résultats.",
+      "steps": {
+        "analysisStrategy": {
+          "title": "Analyse & stratégie",
+          "description": "Nous prenons le temps de comprendre vos enjeux pour bâtir une stratégie sur-mesure."
+        },
+        "designWireframe": {
+          "title": "Conception & maquette",
+          "description": "Nous créons des maquettes interactives qui préfigurent le résultat final."
+        },
+        "development": {
+          "title": "Développement",
+          "description": "Nous développons des solutions robustes, performantes et sécurisées."
+        },
+        "launch": {
+          "title": "Lancement",
+          "description": "Déploiement, mise en ligne et contrôle qualité sur tous les appareils."
+        },
+        "trackingOptimization": {
+          "title": "Suivi & optimisation",
+          "description": "Un accompagnement continu pour optimiser vos performances dans la durée."
+        }
+      }
+    },
+    "stats": {
+      "eyebrow": "EN CHIFFRES",
+      "title": "ARIA en chiffres",
+      "items": {
+        "deliveredProjects": {
+          "label": "PROJETS LIVRÉS"
+        },
+        "teamTalents": {
+          "label": "TALENTS DANS L'ÉQUIPE"
+        },
+        "trustedCompanies": {
+          "label": "ENTREPRISES NOUS FONT CONFIANCE"
+        },
+        "supportAvailability": {
+          "label": "DISPONIBILITÉ SUPPORT"
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "NOS CLIENTS",
+      "title": "Clients de tous secteurs"
+    },
+    "testimonials": {
+      "eyebrow": "TÉMOIGNAGES CLIENTS",
+      "title": "Témoignages de nos clients",
+      "description": "Nos meilleurs ambassadeurs sont nos clients. Voici ce qu'ils disent de leur collaboration avec ARIA.",
+      "items": {
+        "ericRaby": {
+          "quote": "« ARIA a complètement modernisé notre image. Notre nouveau site inspire enfin confiance à nos clients. L'équipe est à l'écoute et très réactive. »",
+          "role": "Client ARIA",
+          "author": "ERIC RABY"
+        },
+        "cgepro": {
+          "quote": "« Nous avions besoin d'un partenaire sérieux pour structurer notre communication digitale. ARIA nous a guidés de A à Z, avec de vraies propositions. »",
+          "role": "Client ARIA",
+          "author": "CGEPRO"
+        },
+        "marqueLocale": {
+          "quote": "« Du logo aux réseaux sociaux, tout est cohérent. Nous avons enfin une identité qui nous ressemble. »",
+          "role": "Client ARIA",
+          "author": "MARQUE LOCALE"
+        }
+      }
+    }
   }
 }

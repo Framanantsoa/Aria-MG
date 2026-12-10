@@ -10,7 +10,7 @@ import {
   ShieldAlert,
   ArrowRight,
 } from '@lucide/vue';
-import SectionBlock from '../components/SectionBlock.vue';
+import SectionBlock from '../components/shared/SectionBlock.vue';
 
 const { t } = useI18n();
 

@@ -1,11 +1,16 @@
 <script setup>
-import { ExternalLink } from '@lucide/vue';
+import { RouterLink } from 'vue-router';
+import { ExternalLink, ArrowRight } from '@lucide/vue';
 import { useI18n } from 'vue-i18n';
 
 defineProps({
   project: {
     type: Object,
     required: true,
+  },
+  fromQuery: {
+    type: Object,
+    default: undefined,
   },
 });
 
@@ -46,9 +51,9 @@ const { t } = useI18n();
         {{ project.description }}
       </p>
 
-      <div v-if="project.caseStudyServices?.length" class="flex flex-wrap gap-1.5 pt-1">
+      <div v-if="project.technologies?.length" class="flex flex-wrap gap-1.5 pt-1">
         <span
-          v-for="service in project.caseStudyServices"
+          v-for="service in project.technologies.slice(0, 5)"
           :key="service"
           class="badge badge-ghost badge-xs px-2.5 py-2.5"
         >
@@ -56,17 +61,26 @@ const { t } = useI18n();
         </span>
       </div>
 
-      <div class="card-actions justify-end mt-auto pt-5 border-t border-base-200/60">
+      <div class="card-actions justify-between items-center gap-2 mt-auto pt-5 border-t border-base-200/60">
         <a
           v-if="project.url"
           :href="project.url"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-secondary btn-sm gap-1.5"
+          class="btn btn-ghost btn-sm gap-1.5"
         >
           <span>{{ t('visitSite') }}</span>
           <ExternalLink class="w-3.5 h-3.5" />
         </a>
+
+        <RouterLink
+          v-if="project.slug"
+          :to="{ path: `/realisations/${project.slug}`, query: fromQuery }"
+          class="btn btn-secondary btn-sm gap-1.5 ml-auto"
+        >
+          <span>{{ t('solutions.discover') }}</span>
+          <ArrowRight class="w-3.5 h-3.5" />
+        </RouterLink>
       </div>
     </div>
   </article>

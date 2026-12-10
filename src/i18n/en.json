@@ -19,19 +19,13 @@
   "heroBadge": "ARIA — Digital Agency",
   "homeTitle": "We build custom digital solutions for your business",
   "homeSubtitle": "Web development, business platforms, branding and artificial intelligence.",
-  "whyAriaTitle": "Why ARIA",
-  "whyAriaDesc": "We bring development, design, marketing and artificial intelligence under one roof to spare you from dealing with multiple providers.",
-  "servicesTitle": "Our services",
-  "servicesDesc": "Four areas of expertise to cover your entire digital presence.",
-  "methodTitle": "Our method",
-  "methodDesc": "Five clear steps, from the first exchange to the continuous improvement of your results.",
   "selectedProjectsTitle": "Selected projects",
   "selectedProjectsDesc": "Concrete projects, designed with ambition and attention to detail. Discover some recent collaborations.",
   "visitSite": "Visit site",
   "retry": "Retry",
   "statusDone": "Completed",
   "statusProgress": "In progress",
-  "error": "Failed to load projects",
+  "error": "Failed to load data",
   "footer": "ARIA — Digital Support. All rights reserved.",
   "chat": {
     "title": "ARIA Assistant",
@@ -68,8 +62,6 @@
     "addressLabel": "Address",
     "addressValue": "Madagascar"
   },
-  "ourServiceTitle": "Our services",
-  "ourServiceDesc": "Four areas of expertise to cover your entire digital presence.",
   "about": {
     "aboutUsTitle": "About",
     "aboutUsDesc": "Your trusted digital partner",
@@ -239,5 +231,286 @@
     "paginationLabel": "Projects pagination",
     "prev": "Previous",
     "next": "Next"
+  },
+  "ourServiceTitle": "Our Solutions & Expertise",
+  "ourServiceDesc": "Explore our four core service pillars designed to accelerate your digital growth.",
+  "solutions": {
+    "switcherLabel": "Select a service offer",
+    "discover": "Discover the solution",
+    "learnMore": "Learn more about this offer",
+    "ctaQuote": "Request a quote",
+    "ctaProjects": "View all our projects",
+    "tabs": {
+      "process": "Process",
+      "details": "Tools & benefits"
+    },
+    "sections": {
+      "tools": "Tools & technologies",
+      "benefits": "Key benefits",
+      "examples": "Project examples"
+    },
+    "items": {
+      "webMobile": {
+        "shortTitle": "Web & Mobile Development",
+        "title": "Web & Mobile Development",
+        "subtitle": "Modern, fast websites and applications built to convert.",
+        "highlights": [
+          "Professional showcase website",
+          "E-commerce store",
+          "Custom web application",
+          "Tailored business tool"
+        ],
+        "overview": "We build high-performing digital solutions combining aesthetics, functionality, and user experience. Every project is tailored to your business needs while ensuring optimal performance across all devices.",
+        "process": [
+          { "title": "Analysis & Strategy", "description": "Deep understanding of your needs and goals" },
+          { "title": "UX/UI Design", "description": "Intuitive and engaging interface design" },
+          { "title": "Development", "description": "Built with modern, reliable technologies" },
+          { "title": "Testing & Optimization", "description": "Quality assurance and performance tuning" },
+          { "title": "Deployment", "description": "Launch and production configuration" },
+          { "title": "Maintenance", "description": "Ongoing support and feature evolution" }
+        ],
+        "benefits": [
+          "Ultra-fast load times",
+          "Optimized responsive design",
+          "SEO built in from day one",
+          "Strengthened security",
+          "Guaranteed scalability",
+          "24/7 technical support"
+        ],
+        "examples": [
+          { "title": "Enterprise Portal", "summary": "Complete platform with employee management" },
+          { "title": "Premium E-commerce", "summary": "Storefront with secure checkout" },
+          { "title": "Mobile App", "summary": "Synced iOS and Android application" }
+        ]
+      },
+      "brandingDesign": {
+        "shortTitle": "Branding & Graphic Design",
+        "title": "Branding & Graphic Design",
+        "subtitle": "A strong visual identity for a memorable brand.",
+        "highlights": [
+          "Logo creation or redesign",
+          "Complete brand guidelines",
+          "Business cards, brochures, posters",
+          "Social media visuals"
+        ],
+        "overview": "We bring your brand identity to life through distinctive, cohesive design. Our creative approach blends marketing strategy with visual craft to strengthen your positioning with your audience.",
+        "process": [
+          { "title": "Brand Audit", "description": "Review of your current market positioning" },
+          { "title": "Art Direction", "description": "Definition of your visual universe" },
+          { "title": "Logo Creation", "description": "Designing a memorable brand mark" },
+          { "title": "Brand Guidelines", "description": "Building a complete identity system" },
+          { "title": "Applications", "description": "Adapting assets across all touchpoints" },
+          { "title": "Usage Guide", "description": "Playbook for consistent execution" }
+        ],
+        "benefits": [
+          "Unique, memorable identity",
+          "Consistency across every touchpoint",
+          "Adapted to every format",
+          "Built to evolve over time",
+          "Immediate visual impact",
+          "Stronger brand awareness"
+        ],
+        "examples": [
+          { "title": "Rebranding", "summary": "Full brand identity refresh" },
+          { "title": "Startup Identity", "summary": "End-to-end brand creation for launch" },
+          { "title": "Packaging", "summary": "Physical product packaging design" }
+        ]
+      },
+      "digitalMarketing": {
+        "shortTitle": "Digital Marketing & Social Media",
+        "title": "Digital Marketing & Social Media",
+        "subtitle": "More visibility, more clients, less wasted time.",
+        "highlights": [
+          "Social media management",
+          "Content creation",
+          "Ad campaigns",
+          "Tailored digital strategy"
+        ],
+        "overview": "We design and execute digital strategies that deliver measurable results. From engaging content to ad campaign optimization, we maximize your digital ROI.",
+        "process": [
+          { "title": "Digital Audit", "description": "Full review of your online presence" },
+          { "title": "Content Strategy", "description": "Editorial planning tailored to your goals" },
+          { "title": "Content Creation", "description": "Producing engaging assets" },
+          { "title": "Social Management", "description": "Community growth and engagement" },
+          { "title": "Ad Campaigns", "description": "Targeted, optimized paid campaigns" },
+          { "title": "Analytics & Reporting", "description": "Performance tracking and refinement" }
+        ],
+        "benefits": [
+          "Increased visibility",
+          "Qualified lead generation",
+          "Measurable ROI",
+          "Engaged community",
+          "Share-worthy content optimization",
+          "Sustainable organic growth"
+        ],
+        "examples": [
+          { "title": "LinkedIn Campaign", "summary": "Qualified B2B lead generation" },
+          { "title": "Instagram Strategy", "summary": "Audience and community growth" },
+          { "title": "Email Marketing", "summary": "Automated, personalized sequences" }
+        ]
+      },
+      "enterpriseAi": {
+        "shortTitle": "AI & Automation Solutions",
+        "title": "Enterprise Solutions (AI & Automation)",
+        "subtitle": "Boost efficiency with intelligent tools.",
+        "highlights": [
+          "Process automation",
+          "Internal tools & dashboards",
+          "API & system integrations"
+        ],
+        "overview": "We design and deploy AI and automation solutions that transform business workflows. From lightweight automation to applied generative AI, we help you scale productivity.",
+        "process": [
+          { "title": "Process Audit", "description": "Identifying high-impact workflow bottlenecks" },
+          { "title": "Solution Design", "description": "Technical architecture of the system" },
+          { "title": "AI Development", "description": "Integrating AI models and capabilities" },
+          { "title": "Automation", "description": "Building automated workflows" },
+          { "title": "Team Enablement", "description": "Hands-on onboarding and adoption" },
+          { "title": "Continuous Optimization", "description": "Data-driven refinement over time" }
+        ],
+        "benefits": [
+          "Lower operational costs",
+          "Fewer manual errors",
+          "24/7 productivity gains",
+          "Data-driven decisions",
+          "Automatic scalability",
+          "Continuous innovation"
+        ],
+        "examples": [
+          { "title": "Support Chatbot", "summary": "24/7 automated customer assistance" },
+          { "title": "HR Automation", "summary": "Streamlined hiring workflows" },
+          { "title": "AI Dashboard", "summary": "Predictive analytics dashboards" }
+        ]
+      }
+    }
+  },
+  "video": {
+    "play": "Play video",
+    "pause": "Pause video"
+  },
+  "projectDetail": {
+    "fallbackTitle": "Project details",
+    "backToProjects": "Back to projects",
+    "translating": "Translating...",
+    "notFound": "This project could not be found or is no longer published.",
+    "overviewTitle": "Project overview",
+    "objectiveTitle": "Main objective",
+    "challengeTitle": "The challenge",
+    "approachTitle": "Our approach",
+    "goalsTitle": "Key goals",
+    "solutionsTitle": "Implemented solutions",
+    "resultsTitle": "Results & outcomes",
+    "metaTitle": "Project summary",
+    "clientLabel": "Client",
+    "statusLabel": "Status",
+    "durationLabel": "Duration",
+    "servicesLabel": "Services",
+    "technologiesLabel": "Technologies",
+    "ctaTitle": "Have a similar project in mind?",
+    "ctaDesc": "Let’s discuss your requirements to build a tailored solution.",
+    "ctaButton": "Discuss your project"
+  },
+  "homePage": {
+    "whyAria": {
+      "eyebrow": "WHY ARIA",
+      "title": "One agency, all your digital expertise",
+      "description": "We bring development, design, marketing, and artificial intelligence under one roof so you don't have to juggle multiple vendors.",
+      "items": {
+        "multidisciplinaryTeam": {
+          "title": "Multidisciplinary team",
+          "description": "25 specialists in development, design, marketing, and data working together on your project."
+        },
+        "endToEndSupport": {
+          "title": "End-to-end support",
+          "description": "From initial discovery to post-launch follow-up: a single point of contact from start to finish."
+        },
+        "builtToConvert": {
+          "title": "Built to convert",
+          "description": "Fast, responsive interfaces engineered for search visibility right from the design stage."
+        },
+        "provenTechnologies": {
+          "title": "Proven technologies",
+          "description": "React, Next.js, Node.js, TypeScript, and the AI tools best suited to your needs."
+        },
+        "onTimeDelivery": {
+          "title": "On-time delivery",
+          "description": "A clear roadmap from day one and regular check-ins so you're never left in the dark."
+        },
+        "fullTransparency": {
+          "title": "Full transparency",
+          "description": "Detailed quotes, written scope, and zero surprises along the way."
+        }
+      }
+    },
+    "method": {
+      "eyebrow": "OUR METHOD",
+      "title": "A simple, transparent process",
+      "description": "Five clear steps, from our first conversation to continuous improvement of your results.",
+      "steps": {
+        "analysisStrategy": {
+          "title": "Discovery & strategy",
+          "description": "We take the time to understand your goals and build a tailor-made strategy."
+        },
+        "designWireframe": {
+          "title": "Design & wireframing",
+          "description": "We craft interactive prototypes that preview the final product."
+        },
+        "development": {
+          "title": "Development",
+          "description": "We build robust, high-performing, and secure solutions."
+        },
+        "launch": {
+          "title": "Launch",
+          "description": "Deployment, go-live, and quality assurance across all devices."
+        },
+        "trackingOptimization": {
+          "title": "Tracking & optimization",
+          "description": "Ongoing support to optimize your performance over time."
+        }
+      }
+    },
+    "stats": {
+      "eyebrow": "BY THE NUMBERS",
+      "title": "ARIA in numbers",
+      "items": {
+        "deliveredProjects": {
+          "label": "DELIVERED PROJECTS"
+        },
+        "teamTalents": {
+          "label": "TEAM MEMBERS"
+        },
+        "trustedCompanies": {
+          "label": "COMPANIES TRUST US"
+        },
+        "supportAvailability": {
+          "label": "SUPPORT AVAILABILITY"
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "OUR CLIENTS",
+      "title": "Clients from all sectors"
+    },
+    "testimonials": {
+      "eyebrow": "CLIENT TESTIMONIALS",
+      "title": "What our clients say",
+      "description": "Our best ambassadors are our clients. Here is what they say about working with ARIA.",
+      "items": {
+        "ericRaby": {
+          "quote": "“ARIA completely modernized our brand image. Our new website finally inspires real confidence in our clients. The team is attentive and very responsive.”",
+          "role": "ARIA Client",
+          "author": "ERIC RABY"
+        },
+        "cgepro": {
+          "quote": "“We needed a reliable partner to structure our digital communication. ARIA guided us from A to Z with genuine, practical recommendations.”",
+          "role": "ARIA Client",
+          "author": "CGEPRO"
+        },
+        "marqueLocale": {
+          "quote": "“From the logo to social media, everything is cohesive. We finally have an identity that truly reflects who we are.”",
+          "role": "ARIA Client",
+          "author": "LOCAL BRAND"
+        }
+      }
+    }
   }
 }

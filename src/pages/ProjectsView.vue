@@ -1,12 +1,22 @@
 <script setup>
-import { ref, watch } from 'vue';
+import { ref, computed, watch } from 'vue';
+import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { ChevronLeft, ChevronRight } from '@lucide/vue';
-import SectionBlock from '../components/SectionBlock.vue';
-import ProjectCard from '../components/ProjectCard.vue';
+import SectionBlock from '../components/shared/SectionBlock.vue';
+import ProjectCard from '../components/projects/ProjectCard.vue';
 import { useProjects, PROJECTS_PER_PAGE } from '../composables/useProjects';
 
+const route = useRoute();
+const router = useRouter();
 const { t } = useI18n();
+
+function parsePageParam(rawPage) {
+  const num = Number.parseInt(Array.isArray(rawPage) ? rawPage[0] : rawPage, 10);
+  return Number.isFinite(num) && num >= 1 ? num : 1;
+}
+
+const initialPage = parsePageParam(route.query.page);
 
 const {
   paginatedProjects,
@@ -19,7 +29,46 @@ const {
   goToPage,
   nextPage,
   prevPage,
-} = useProjects({ pageSize: PROJECTS_PER_PAGE });
+} = useProjects({ pageSize: PROJECTS_PER_PAGE, initialPage });
+
+// Keep `currentPage` in sync when `?page=` changes (e.g., browser back/forward)
+watch(
+  () => route.query.page,
+  (nextRawPage) => {
+    const target = parsePageParam(nextRawPage);
+    if (target !== currentPage.value) {
+      goToPage(target);
+    }
+  }
+);
+
+// Write `?page=` to the URL whenever `currentPage` changes (omit `?page=1` for clean URLs)
+watch(currentPage, (page) => {
+  const nextQuery = { ...route.query };
+  if (page <= 1) {
+    delete nextQuery.page;
+  } else {
+    nextQuery.page = String(page);
+  }
+
+  const currentQueryPage = route.query.page ? String(route.query.page) : undefined;
+  const desiredQueryPage = nextQuery.page;
+
+  if (currentQueryPage !== desiredQueryPage) {
+    router.replace({ query: nextQuery });
+  }
+});
+
+// Clamp URL query if `totalPages` shrinks once projects load
+watch([totalPages, loading], ([maxPage, isLoading]) => {
+  if (!isLoading && currentPage.value > maxPage) {
+    goToPage(maxPage);
+  }
+});
+
+const backToListQuery = computed(() =>
+  currentPage.value > 1 ? { page: String(currentPage.value) } : undefined
+);
 
 const gridTopRef = ref(null);
 
@@ -58,7 +107,7 @@ watch(currentPage, () => {
           </span>
         </div>
 
-        <!-- Chargement : 12 squelettes (3 colonnes x 4 lignes sur lg) -->
+        <!-- Chargement -->
         <div v-if="loading" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           <div
             v-for="n in PROJECTS_PER_PAGE"
@@ -78,12 +127,13 @@ watch(currentPage, () => {
           <p class="text-sm sm:text-base opacity-80">{{ t('projectsPage.empty') }}</p>
         </div>
 
-        <!-- Grille 3 colonnes x 4 lignes (12 projets max par page) -->
+        <!-- Grille -->
         <div v-else class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           <ProjectCard
             v-for="project in paginatedProjects"
             :key="project.id"
             :project="project"
+            :from-query="backToListQuery"
           />
         </div>
 

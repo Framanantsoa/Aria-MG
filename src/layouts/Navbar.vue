@@ -24,6 +24,15 @@ const navItems = [
 
 function setLocale(nextLocale) {
   locale.value = nextLocale;
+  localStorage.setItem('aria_locale', nextLocale);
+  document.documentElement.setAttribute('lang', nextLocale);
+}
+
+function closeMobileMenu(event) {
+  event.currentTarget?.blur();
+  if (document.activeElement instanceof HTMLElement) {
+    document.activeElement.blur();
+  }
 }
 </script>
 
@@ -144,6 +153,7 @@ function setLocale(nextLocale) {
                 :to="item.to"
                 class="rounded-2xl px-4 py-2 transition-colors hover:bg-[#f97316]/20"
                 active-class="!bg-[#f97316] !text-white font-semibold rounded-2xl"
+                @click="closeMobileMenu"
               >
                 {{ t(item.key) }}
               </RouterLink>

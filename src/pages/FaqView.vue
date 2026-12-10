@@ -2,7 +2,7 @@
 import { RouterLink } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { MessageSquarePlus, HelpCircle } from '@lucide/vue';
-import SectionBlock from '../components/SectionBlock.vue';
+import SectionBlock from '../components/shared/SectionBlock.vue';
 import { useFaq } from '../composables/useFaq';
 
 const { t } = useI18n();
@@ -13,12 +13,11 @@ const { groupedFaq, loading, error, fetchFaq } = useFaq();
   <div>
     <SectionBlock
       id="faq-page"
-      index="FAQ"
       :title="t('faqPage.pageTitle')"
       :description="t('faqPage.pageDesc')"
       :bordered="false"
     >
-      <template #action>
+      <!-- <template #action>
         <RouterLink
           to="/contacts"
           class="btn bg-[#f97316] hover:bg-[#ea580c] text-white border-0 gap-2"
@@ -26,7 +25,7 @@ const { groupedFaq, loading, error, fetchFaq } = useFaq();
           <MessageSquarePlus class="w-4 h-4" />
           <span>{{ t('faqPage.askQuestion') }}</span>
         </RouterLink>
-      </template>
+      </template> -->
 
       <!-- Chargement -->
       <div v-if="loading" class="space-y-6">

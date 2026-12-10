@@ -8,6 +8,7 @@ import TermsView from '../pages/TermsView.vue';
 import PrivacyView from '../pages/PrivacyView.vue';
 import LegalNoticeView from '../pages/LegalNoticeView.vue';
 import ProjectsView from '../pages/ProjectsView.vue';
+import ProjectDetailView from '../pages/ProjectDetailView.vue';
 
 export const routes = [
   {
@@ -38,6 +39,17 @@ export const routes = [
         titleKey: 'nav.realisations',
         description:
         'Découvrez les réalisations de l’agence digitale ARIA : sites web, applications, identités visuelles et solutions sur mesure.',
+    },
+  },
+  {
+    path: '/realisations/:slug',
+    name: 'project-detail',
+    component: ProjectDetailView,
+      meta: {
+      titleKey: 'projectDetail.fallbackTitle',
+      descriptionKey: 'projectsPage.pageDesc',
+      breadcrumbKey: 'projectDetail.fallbackTitle',
+      requiresSlug: true,
     },
   },
   {

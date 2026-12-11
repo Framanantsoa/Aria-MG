@@ -1,9 +1,13 @@
 import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
 import { translateFrToEn } from '../utils/translate';
+import { getApiBaseUrl, getEnvNumber } from '../utils/env';
 
-const FAQ_API_URL = 'https://www.aria-mg.com/api/faq';
-const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
+const API_BASE_URL = getApiBaseUrl();
+const FAQ_API_URL = `${API_BASE_URL}/faq`;
+const CACHE_TTL_MINUTES = getEnvNumber('VITE_CACHE_TTL_MINUTES', 15, { min: 0.1 });
+const CACHE_TTL_MS = CACHE_TTL_MINUTES * 60 * 1000;   // Default 15min
+
 const TRANSLATION_STORAGE_KEY = 'aria_faq_en_cache_v3';
 
 function loadPersistedTranslations() {

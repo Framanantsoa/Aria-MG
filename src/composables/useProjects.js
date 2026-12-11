@@ -2,8 +2,9 @@ import { ref, computed, watch, onMounted } from 'vue';
 import { storeToRefs } from 'pinia';
 import { useI18n } from 'vue-i18n';
 import { useProjectsStore } from '../stores/projects';
+import { getEnvNumber } from '../utils/env';
 
-export const PROJECTS_PER_PAGE = 9;
+export const PROJECTS_PER_PAGE = getEnvNumber('VITE_PROJECTS_PER_PAGE', 9, { min: 1 });
 
 export function useProjects({
   pageSize = PROJECTS_PER_PAGE,

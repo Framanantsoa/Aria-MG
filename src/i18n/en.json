@@ -123,9 +123,10 @@
       "messagePlaceholder": "Tell us about your needs or project...",
       "submit": "Send message",
       "sending": "Sending...",
-      "successMessage": "Your message has been sent. Our team will get back to you as soon as possible.",
-      "requiredError": "Please enter your name, email, and message.",
-      "submitError": "Something went wrong while sending your message. Please try again."
+      "requiredError": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "submitError": "An error occurred while sending your message. Please try again.",
+      "successMessage": "Your message has been sent. We will get back to you shortly."
     }
   },
   "faqPage": {
@@ -236,7 +237,7 @@
   "ourServiceDesc": "Explore our four core service pillars designed to accelerate your digital growth.",
   "solutions": {
     "switcherLabel": "Select a service offer",
-    "discover": "Discover the solution",
+    "discover": "More details",
     "learnMore": "Learn more about this offer",
     "ctaQuote": "Request a quote",
     "ctaProjects": "View all our projects",
@@ -510,6 +511,73 @@
           "role": "ARIA Client",
           "author": "LOCAL BRAND"
         }
+      }
+    }
+  },
+  "quote": {
+    "title": "Request a Quote — ARIA",
+    "description": "Share your project scope, target languages, and contact details to get a tailored quote from ARIA.",
+    "badge": "Tailored Quote",
+    "heading": "Request a Quote",
+    "subheading": "Complete these 3 steps so we can scope your project accurately.",
+    "stepLabel": "Step {step}/{total}",
+    "steps": {
+      "need": "Need",
+      "languages": "Languages",
+      "contact": "Contact Info"
+    },
+    "actions": {
+      "previous": "Previous",
+      "next": "Next",
+      "submit": "Submit Request",
+      "submitting": "Sending..."
+    },
+    "form": {
+      "service": "Requested service",
+      "servicePlaceholder": "Select a service",
+      "services": {
+        "dev": "Web & Mobile Development",
+        "branding": "Branding & Graphic Design",
+        "marketing": "Digital Marketing & Social Media",
+        "ia": "Ai & Automation Solutions"
+      },
+      "description": "Project description",
+      "descriptionPlaceholder": "Describe your goals, key features, and target timeline...",
+      "languagesLabel": "Project languages",
+      "languages": {
+        "fr": "FR",
+        "en": "EN",
+        "mg": "MG",
+        "es": "ES",
+        "other": "Other"
+      },
+      "otherLanguage": "Specify other language",
+      "otherLanguagePlaceholder": "e.g., German, Italian...",
+      "details": "Additional details",
+      "detailsPlaceholder": "Technical constraints, integrations, rough budget, or notes...",
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "company": "Company",
+      "companyPlaceholder": "Your company or organization",
+      "email": "Email",
+      "emailPlaceholder": "you{'@'}company.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+261 ...",
+      "country": "Country",
+      "countryPlaceholder": "Madagascar, France...",
+      "successMessage": "Your quote request has been sent. Our team will get back to you shortly.",
+      "errors": {
+        "serviceRequired": "Please select a service.",
+        "descriptionRequired": "Please describe your project.",
+        "languagesRequired": "Please select at least one language.",
+        "otherLanguageRequired": "Please specify the other language.",
+        "nameRequired": "Name is required.",
+        "companyRequired": "Company is required.",
+        "emailRequired": "Email address is required.",
+        "emailInvalid": "Please enter a valid email address.",
+        "phoneInvalidFormat": "Phone number must start with + followed by the country code and contain only digits (e.g. +261 34 00 000 00).",
+        "phoneMinLength": "Phone number must contain between 8 and 15 digits.", 
+        "submitError": "An error occurred while submitting your request. Please try again."
       }
     }
   }

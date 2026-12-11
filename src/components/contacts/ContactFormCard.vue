@@ -2,6 +2,8 @@
 import { reactive, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { Send, CheckCircle2, AlertCircle } from '@lucide/vue';
+import FormField from '../ui/FormField.vue';
+import { validateContactForm } from '../../validators/contactValidator.js';
 
 const emit = defineEmits(['submitted']);
 const { t } = useI18n();
@@ -15,9 +17,30 @@ const form = reactive({
   message: '',
 });
 
+// Stores i18n keys (e.g. 'contact.form.requiredError') or empty string
+const fieldErrors = reactive({
+  name: '',
+  company: '',
+  email: '',
+  country: '',
+  phone: '',
+  message: '',
+});
+
 const submitting = ref(false);
 const submitted = ref(false);
-const errorMessage = ref('');
+const successKey = ref('');
+const errorKey = ref('');
+
+function translateKey(key) {
+  return key ? t(key) : '';
+}
+
+function resetFieldErrors() {
+  Object.keys(fieldErrors).forEach((key) => {
+    fieldErrors[key] = '';
+  });
+}
 
 function resetForm() {
   form.name = '';
@@ -26,38 +49,39 @@ function resetForm() {
   form.country = '';
   form.phone = '';
   form.message = '';
+  errorKey.value = '';
+  resetFieldErrors();
 }
 
 async function handleSubmit() {
-  errorMessage.value = '';
+  errorKey.value = '';
+  successKey.value = '';
   submitted.value = false;
+  resetFieldErrors();
 
-  if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
-    errorMessage.value = t('contact.form.requiredError');
+  const result = await validateContactForm(form);
+  if (!result.valid) {
+    Object.assign(fieldErrors, result.errors);
     return;
   }
 
   submitting.value = true;
 
   try {
-    const payload = {
-      name: form.name.trim(),
-      company: form.company.trim(),
-      email: form.email.trim(),
-      country: form.country.trim(),
-      phone: form.phone.trim(),
-      message: form.message.trim(),
-    };
+    // Appel endpoint API
+    await new Promise((resolve) => 
+      setTimeout(resolve, 600)
+    );
 
-    // Remplace cet appel par ton endpoint API si nécessaire (ex. POST /api/contact)
-    await new Promise((resolve) => setTimeout(resolve, 600));
-
-    emit('submitted', payload);
+    emit('submitted', result.data);
     submitted.value = true;
+    successKey.value = 'contact.form.successMessage';
     resetForm();
-  } catch {
-    errorMessage.value = t('contact.form.submitError');
-  } finally {
+  } 
+  catch {
+    errorKey.value = 'contact.form.submitError';
+  } 
+  finally {
     submitting.value = false;
   }
 }
@@ -74,105 +98,85 @@ async function handleSubmit() {
 
     <div v-if="submitted" role="status" class="alert alert-success mt-6">
       <CheckCircle2 class="w-5 h-5 shrink-0" />
-      <span>{{ t('contact.form.successMessage') }}</span>
+      <span>{{ translateKey(successKey) }}</span>
     </div>
 
-    <div v-if="errorMessage" role="alert" class="alert alert-error mt-6">
+    <div v-if="errorKey" role="alert" class="alert alert-error mt-6">
       <AlertCircle class="w-5 h-5 shrink-0" />
-      <span>{{ errorMessage }}</span>
+      <span>{{ translateKey(errorKey) }}</span>
     </div>
 
-    <form class="mt-6 space-y-5" @submit.prevent="handleSubmit">
+    <form class="mt-6 space-y-4" novalidate @submit.prevent="handleSubmit">
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <!-- Nom -->
-        <div class="form-control">
-          <label for="contact-name" class="label">
-            <span class="label-text font-medium">{{ t('contact.form.name') }} *</span>
-          </label>
-          <input
-            id="contact-name"
-            v-model="form.name"
-            type="text"
-            required
-            :placeholder="t('contact.form.namePlaceholder')"
-            class="input input-bordered w-full focus:border-[#f97316] focus:outline-none"
-          />
-        </div>
+        <FormField
+          id="contact-name"
+          v-model="form.name"
+          :label="t('contact.form.name')"
+          :placeholder="t('contact.form.namePlaceholder')"
+          :required="true"
+          :disabled="submitting"
+          :error="translateKey(fieldErrors.name)"
+          @update:model-value="fieldErrors.name = ''"
+        />
 
-        <!-- Entreprise -->
-        <div class="form-control">
-          <label for="contact-company" class="label">
-            <span class="label-text font-medium">{{ t('contact.form.company') }}</span>
-          </label>
-          <input
-            id="contact-company"
-            v-model="form.company"
-            type="text"
-            :placeholder="t('contact.form.companyPlaceholder')"
-            class="input input-bordered w-full focus:border-[#f97316] focus:outline-none"
-          />
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <!-- Email -->
-        <div class="form-control">
-          <label for="contact-email" class="label">
-            <span class="label-text font-medium">{{ t('contact.form.email') }} *</span>
-          </label>
-          <input
-            id="contact-email"
-            v-model="form.email"
-            type="email"
-            required
-            :placeholder="t('contact.form.emailPlaceholder')"
-            class="input input-bordered w-full focus:border-[#f97316] focus:outline-none"
-          />
-        </div>
-
-        <!-- Téléphone -->
-        <div class="form-control">
-          <label for="contact-phone" class="label">
-            <span class="label-text font-medium">{{ t('contact.form.phone') }}</span>
-          </label>
-          <input
-            id="contact-phone"
-            v-model="form.phone"
-            type="tel"
-            :placeholder="t('contact.form.phonePlaceholder')"
-            class="input input-bordered w-full focus:border-[#f97316] focus:outline-none"
-          />
-        </div>
-      </div>
-
-      <!-- Pays -->
-      <div class="form-control">
-        <label for="contact-country" class="label">
-          <span class="label-text font-medium">{{ t('contact.form.country') }}</span>
-        </label>
-        <input
-          id="contact-country"
-          v-model="form.country"
-          type="text"
-          :placeholder="t('contact.form.countryPlaceholder')"
-          class="input input-bordered w-full focus:border-[#f97316] focus:outline-none"
+        <FormField
+          id="contact-company"
+          v-model="form.company"
+          :label="t('contact.form.company')"
+          :placeholder="t('contact.form.companyPlaceholder')"
+          :disabled="submitting"
+          :error="translateKey(fieldErrors.company)"
+          @update:model-value="fieldErrors.company = ''"
         />
       </div>
 
-      <!-- Message -->
-      <div class="form-control">
-        <label for="contact-message" class="label">
-          <span class="label-text font-medium">{{ t('contact.form.message') }} *</span>
-        </label>
-        <textarea
-          id="contact-message"
-          v-model="form.message"
-          rows="5"
-          required
-          :placeholder="t('contact.form.messagePlaceholder')"
-          class="textarea textarea-bordered w-full focus:border-[#f97316] focus:outline-none leading-relaxed"
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <FormField
+          id="contact-email"
+          v-model="form.email"
+          type="email"
+          :label="t('contact.form.email')"
+          :placeholder="t('contact.form.emailPlaceholder')"
+          :required="true"
+          :disabled="submitting"
+          :error="translateKey(fieldErrors.email)"
+          @update:model-value="fieldErrors.email = ''"
+        />
+
+        <FormField
+          id="contact-phone"
+          v-model="form.phone"
+          type="tel"
+          :label="t('contact.form.phone')"
+          :placeholder="t('contact.form.phonePlaceholder')"
+          :disabled="submitting"
+          :error="translateKey(fieldErrors.phone)"
+          @update:model-value="fieldErrors.phone = ''"
         />
       </div>
+
+      <FormField
+        id="contact-country"
+        v-model="form.country"
+        :label="t('contact.form.country')"
+        :placeholder="t('contact.form.countryPlaceholder')"
+        :disabled="submitting"
+        :error="translateKey(fieldErrors.country)"
+        @update:model-value="fieldErrors.country = ''"
+      />
+
+      <FormField
+        id="contact-message"
+        v-model="form.message"
+        as="textarea"
+        rows="5"
+        :label="t('contact.form.message')"
+        :placeholder="t('contact.form.messagePlaceholder')"
+        :required="true"
+        :disabled="submitting"
+        :error="translateKey(fieldErrors.message)"
+        @update:model-value="fieldErrors.message = ''"
+      />
 
       <div class="pt-2 flex justify-end">
         <button

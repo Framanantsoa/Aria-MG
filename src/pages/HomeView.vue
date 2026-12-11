@@ -15,6 +15,7 @@ import {
   clientsData,
   testimonialsData,
 } from '../data/home';
+import ReadyCard from '../components/shared/ReadyCard.vue';
 
 const { t } = useI18n();
 
@@ -414,6 +415,8 @@ onBeforeUnmount(() => {
         </div>
       </div>
     </section>
+
+    <ReadyCard />
   </div>
 </template>
 

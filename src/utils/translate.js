@@ -1,5 +1,7 @@
-const GOOGLE_GTX_URL = 'https://translate.googleapis.com/translate_a/single';
-const MYMEMORY_URL = 'https://api.mymemory.translated.net/get';
+const GOOGLE_GTX_URL =
+  import.meta.env.VITE_GOOGLE_GTX_URL || 'https://translate.googleapis.com/translate_a/single';
+const MYMEMORY_URL =
+  import.meta.env.VITE_MYMEMORY_URL || 'https://api.mymemory.translated.net/get';
 
 function isValidTranslation(original, translated) {
   if (!translated || typeof translated !== 'string') return false;

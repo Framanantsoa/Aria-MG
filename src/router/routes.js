@@ -9,6 +9,7 @@ import PrivacyView from '../pages/PrivacyView.vue';
 import LegalNoticeView from '../pages/LegalNoticeView.vue';
 import ProjectsView from '../pages/ProjectsView.vue';
 import ProjectDetailView from '../pages/ProjectDetailView.vue';
+import QuoteRequestView from '../pages/QuoteRequestView.vue';
 
 export const routes = [
   {
@@ -110,6 +111,16 @@ export const routes = [
         titleKey: 'legal.terms',
         description:
         'Conditions générales d’utilisation et de prestations de services de l’agence digitale ARIA.',
+    },
+  },
+  {
+    path: '/devis',
+    name: 'quote-request',
+    component: QuoteRequestView,
+    meta: {
+      titleKey: 'quote.title',
+      descriptionKey: 'quote.description',
+      breadcrumbKey: 'nav.quote',
     },
   }
 ];

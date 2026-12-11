@@ -14,7 +14,6 @@ defineProps({
   },
   description: {
     type: String,
-    required: true,
   },
   bordered: {
     type: Boolean,

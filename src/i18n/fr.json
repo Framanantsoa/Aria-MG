@@ -125,9 +125,10 @@
       "messagePlaceholder": "Décrivez votre besoin ou votre projet...",
       "submit": "Envoyer le message",
       "sending": "Envoi en cours...",
-      "successMessage": "Votre message a bien été envoyé. Notre équipe vous répondra dès que possible.",
-      "requiredError": "Veuillez renseigner votre nom, votre email et votre message.",
-      "submitError": "Une erreur est survenue lors de l'envoi. Veuillez réessayer."
+      "requiredError": "Ce champ est obligatoire.",
+      "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+      "submitError": "Une erreur est survenue lors de l'envoi. Veuillez réessayer.",
+      "successMessage": "Votre message a bien été envoyé. Notre équipe vous répondra dès que possible."
     }
   },
   "faqPage": {
@@ -236,7 +237,7 @@
   },
   "solutions": {
     "switcherLabel": "Sélectionner une offre",
-    "discover": "Découvrir la solution",
+    "discover": "Plus de détails",
     "learnMore": "En savoir plus sur cette offre",
     "ctaQuote": "Demander un devis",
     "ctaProjects": "Voir toutes nos réalisations",
@@ -510,6 +511,73 @@
           "role": "Client ARIA",
           "author": "MARQUE LOCALE"
         }
+      }
+    }
+  },
+  "quote": {
+    "title": "Demande de devis — ARIA",
+    "description": "Décrivez votre projet digital, les langues cibles et vos coordonnées pour recevoir un devis personnalisé avec ARIA.",
+    "badge": "Devis personnalisé",
+    "heading": "Demander un devis",
+    "subheading": "Complétez ces 3 étapes pour nous aider à cadrer votre besoin.",
+    "stepLabel": "Étape {step}/{total}",
+    "steps": {
+      "need": "Besoin",
+      "languages": "Langues",
+      "contact": "Coordonnées"
+    },
+    "actions": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours..."
+    },
+    "form": {
+      "service": "Service souhaité",
+      "servicePlaceholder": "Sélectionnez un service",
+      "services": {
+        "dev": "Développement web & mobile",
+        "branding": "Branding & Design Graphique",
+        "marketing": "Marketing Digital & Réseaux Sociaux",
+        "ia": "Solutions IA & Automatisation"
+      },
+      "description": "Description du projet",
+      "descriptionPlaceholder": "Décrivez les objectifs, fonctionnalités attendues et échéances...",
+      "languagesLabel": "Langues du projet",
+      "languages": {
+        "fr": "FR",
+        "en": "EN",
+        "mg": "MG",
+        "es": "ES",
+        "other": "Autre"
+      },
+      "otherLanguage": "Précisez l'autre langue",
+      "otherLanguagePlaceholder": "Ex. : Allemand, Italien...",
+      "details": "Précisions complémentaires",
+      "detailsPlaceholder": "Contraintes techniques, intégrations, budget indicatif ou remarques...",
+      "name": "Nom",
+      "namePlaceholder": "Votre nom complet",
+      "company": "Entreprise",
+      "companyPlaceholder": "Nom de votre entreprise ou organisation",
+      "email": "Email",
+      "emailPlaceholder": "vous{'@'}entreprise.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+261 ...",
+      "country": "Pays",
+      "countryPlaceholder": "Madagascar, France...",
+      "successMessage": "Votre demande de devis a bien été envoyée. Notre équipe reviendra vers vous rapidement.",
+      "errors": {
+        "serviceRequired": "Veuillez sélectionner un service.",
+        "descriptionRequired": "Veuillez décrire votre projet.",
+        "languagesRequired": "Veuillez sélectionner au moins une langue.",
+        "otherLanguageRequired": "Veuillez préciser l'autre langue.",
+        "nameRequired": "Le nom est obligatoire.",
+        "companyRequired": "L'entreprise est obligatoire.",
+        "emailRequired": "L'adresse e-mail est obligatoire.",
+        "emailInvalid": "Veuillez saisir une adresse e-mail valide.",
+        "phoneInvalidFormat": "Le numéro doit commencer par + suivi de l'indicatif pays et ne contenir que des chiffres (ex. : +261 34 00 000 00).",
+        "phoneMinLength": "Le numéro de téléphone doit contenir entre 8 et 15 chiffres.",
+        "submitError": "Une erreur est survenue lors de l'envoi. Veuillez réessayer."
       }
     }
   }

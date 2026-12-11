@@ -45,9 +45,9 @@ function closeMobileMenu(event) {
         : 'bg-[#e6d5c8]/95 border-[#cbb3a1] text-[#24150f]'
     "
   >
-    <div class="navbar w-full max-w-none h-24 min-h-24 px-4 sm:px-6 lg:px-10">
+    <div class="navbar w-full max-w-none h-24 min-h-24 px-4 sm:px-6 lg:px-10 gap-2">
       <!-- Logo à gauche -->
-      <div class="navbar-start">
+      <div class="navbar-start lg:flex-1 lg:basis-0 min-w-0">
         <RouterLink
           to="/"
           :aria-label="t('nav.homeAria')"
@@ -63,42 +63,47 @@ function closeMobileMenu(event) {
       </div>
 
       <!-- Liens desktop au centre -->
-      <div class="navbar-center hidden lg:flex">
-        <ul class="menu menu-horizontal px-1 gap-2 text-base items-center">
-          <li v-for="item in navItems" :key="item.to">
+      <nav
+        aria-label="Primary navigation"
+        class="navbar-center hidden lg:flex lg:shrink-0 justify-center"
+      >
+        <ul class="menu menu-horizontal px-1 gap-2 text-base items-center flex-nowrap">
+          <li v-for="item in navItems" :key="item.to" class="shrink-0">
             <RouterLink
               :to="item.to"
-              class="rounded-full px-4 py-2 transition-colors hover:bg-[#f97316]/20"
+              class="rounded-full px-4 py-2 whitespace-nowrap transition-colors hover:bg-[#f97316]/20"
               active-class="!bg-[#f97316] !text-white font-semibold rounded-full"
             >
               {{ t(item.key) }}
             </RouterLink>
           </li>
         </ul>
-      </div>
+      </nav>
 
       <!-- Thème + Drapeaux + Menu sandwich à droite -->
-      <div class="navbar-end gap-2 sm:gap-3">
+      <div class="navbar-end lg:flex-1 lg:basis-0 shrink-0 justify-end gap-1 sm:gap-3">
         <button
           type="button"
-          class="btn btn-ghost btn-circle border-0 shadow-none"
+          class="btn btn-ghost btn-circle btn-sm sm:btn-md border-0 shadow-none shrink-0"
           :class="isDarkTheme ? 'text-[#f5efe9] hover:bg-[#1e120c]' : 'text-[#24150f] hover:bg-[#d7c2b2]'"
           :aria-label="isDarkTheme ? t('theme.switchToLight') : t('theme.switchToDark')"
           @click="emit('toggle-theme')"
         >
-          <Sun v-if="isDarkTheme" class="w-5 h-5" />
-          <Moon v-else class="w-5 h-5" />
+          <Sun v-if="isDarkTheme" class="w-4 h-4 sm:w-5 sm:h-5" />
+          <Moon v-else class="w-4 h-4 sm:w-5 sm:h-5" />
         </button>
 
         <div
-          class="join rounded-lg overflow-hidden border"
+          role="group"
+          aria-label="Language switcher"
+          class="join shrink-0 rounded-lg overflow-hidden border"
           :class="isDarkTheme ? 'border-[#2b1912] bg-[#160d09]' : 'border-[#cbb3a1] bg-[#ede0d6]'"
         >
           <button
             type="button"
             aria-label="Français"
             title="Français"
-            class="btn btn-sm join-item px-2.5 border-0 shadow-none text-base leading-none"
+            class="btn join-item h-7 min-h-7 sm:h-8 sm:min-h-8 px-2 sm:px-2.5 min-w-0 border-0 shadow-none text-sm sm:text-base leading-none"
             :class="
               locale === 'fr'
                 ? 'bg-[#f97316] text-white hover:bg-[#ea580c]'
@@ -108,13 +113,13 @@ function closeMobileMenu(event) {
             "
             @click="setLocale('fr')"
           >
-            <span aria-hidden="true">🇫🇷</span>
+            <span aria-hidden="true" class="inline-block leading-none">🇫🇷</span>
           </button>
           <button
             type="button"
             aria-label="English"
             title="English"
-            class="btn btn-sm join-item px-2.5 border-0 shadow-none text-base leading-none"
+            class="btn join-item h-7 min-h-7 sm:h-8 sm:min-h-8 px-2 sm:px-2.5 min-w-0 border-0 shadow-none text-sm sm:text-base leading-none"
             :class="
               locale === 'en'
                 ? 'bg-[#f97316] text-white hover:bg-[#ea580c]'
@@ -124,20 +129,20 @@ function closeMobileMenu(event) {
             "
             @click="setLocale('en')"
           >
-            <span aria-hidden="true">🇬🇧</span>
+            <span aria-hidden="true" class="inline-block leading-none">🇬🇧</span>
           </button>
         </div>
 
         <!-- Menu burger mobile à droite -->
-        <div class="dropdown dropdown-end lg:hidden">
+        <div class="dropdown dropdown-end lg:hidden shrink-0">
           <div
             tabindex="0"
             role="button"
-            class="btn btn-ghost btn-square border-0 shadow-none"
+            class="btn btn-ghost btn-square btn-sm sm:btn-md border-0 shadow-none"
             :class="isDarkTheme ? 'text-[#f5efe9] hover:bg-[#1e120c]' : 'text-[#24150f] hover:bg-[#d7c2b2]'"
             :aria-label="t('nav.menu')"
           >
-            <Menu class="w-6 h-6" />
+            <Menu class="w-5 h-5 sm:w-6 sm:h-6" />
           </div>
           <ul
             tabindex="0"

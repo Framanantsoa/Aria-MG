@@ -18,14 +18,8 @@ const details = defineModel('details', {
 });
 
 defineProps({
-  errors: {
-    type: Object,
-    default: () => ({}),
-  },
-  disabled: {
-    type: Boolean,
-    default: false,
-  },
+  errors: { type: Object, default: () => ({}), },
+  disabled: { type: Boolean, default: false, },
 });
 
 const emit = defineEmits(['clear-error']);
@@ -77,8 +71,7 @@ function translateKey(key) {
         />
       </div>
 
-      <p
-        v-if="errors.languages"
+      <p v-if="errors.languages"
         role="alert"
         class="text-xs text-error mt-1.5 leading-snug"
       >

@@ -9,14 +9,8 @@ const phone = defineModel('phone', { type: String, default: '' });
 const country = defineModel('country', { type: String, default: '' });
 
 defineProps({
-  errors: {
-    type: Object,
-    default: () => ({}),
-  },
-  disabled: {
-    type: Boolean,
-    default: false,
-  },
+  errors: { type: Object, default: () => ({}), },
+  disabled: { type: Boolean, default: false, },
 });
 
 const emit = defineEmits(['clear-error']);
@@ -73,6 +67,7 @@ function translateKey(key) {
         type="tel"
         :label="t('quote.form.phone')"
         :placeholder="t('quote.form.phonePlaceholder')"
+        :required="true"
         :disabled="disabled"
         :error="translateKey(errors.phone)"
         @update:model-value="emit('clear-error', 'phone')"

@@ -49,7 +49,7 @@ export const step3Schema = yup.object({
   phone: yup
     .string()
     .trim()
-    .default('')
+    .required('quote.form.errors.phoneRequired')
     .test(
       'phone-format',
       'quote.form.errors.phoneInvalidFormat',

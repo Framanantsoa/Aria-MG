@@ -8,6 +8,7 @@ import QuoteStepNeed from '../components/quote/QuoteStepNeed.vue';
 import QuoteStepLanguages from '../components/quote/QuoteStepLanguages.vue';
 import QuoteStepContact from '../components/quote/QuoteStepContact.vue';
 import { validateQuoteStep, validateFullQuote } from '../validators/quoteValidator';
+import { useQuoteRequest } from '../composables/useQuoteRequest';
 
 defineProps({
   isDarkTheme: {
@@ -18,6 +19,15 @@ defineProps({
 
 const route = useRoute();
 const { t } = useI18n();
+
+const {
+  submitting,
+  submitted,
+  successKey,
+  errorKey,
+  resetStatus,
+  sendQuoteRequest,
+} = useQuoteRequest();
 
 const ALLOWED_SERVICES = ['dev', 'branding', 'marketing', 'ia'];
 
@@ -50,9 +60,9 @@ const fieldErrors = reactive({
   country: '',
 });
 
-const submitting = ref(false);
-const submitted = ref(false);
-const submitErrorKey = ref('');
+function translateKey(key) {
+  return key ? t(key) : '';
+}
 
 function applyOfferQuery(rawOffer) {
   if (typeof rawOffer !== 'string') return;
@@ -102,14 +112,13 @@ function resetForm() {
   form.email = '';
   form.phone = '';
   form.country = '';
-  submitErrorKey.value = '';
   currentStep.value = 1;
   clearAllErrors();
-  applyOfferQuery(route.query.offer);
+  applyOfferQuery(route.query.service);
 }
 
 async function handleNextStep() {
-  submitErrorKey.value = '';
+  resetStatus();
   const result = await validateQuoteStep(currentStep.value, form);
   if (!result.valid) {
     Object.assign(fieldErrors, result.errors);
@@ -123,15 +132,14 @@ async function handleNextStep() {
 }
 
 function handlePrevStep() {
-  submitErrorKey.value = '';
+  resetStatus();
   if (currentStep.value > 1) {
     currentStep.value -= 1;
   }
 }
 
 async function handleSubmit() {
-  submitErrorKey.value = '';
-  submitted.value = false;
+  resetStatus();
 
   const result = await validateFullQuote(form);
   if (!result.valid) {
@@ -145,19 +153,10 @@ async function handleSubmit() {
     }
     return;
   }
-
-  submitting.value = true;
-  try {
-    // Remplace cet appel par ton endpoint API (ex. POST /api/quotes)
-    await new Promise((resolve) => 
-        setTimeout(resolve, 600)
-    );
-    submitted.value = true;
+  
+  const response = await sendQuoteRequest(result.data);
+  if (response.ok) {
     resetForm();
-  } catch {
-    submitErrorKey.value = 'quote.form.errors.submitError';
-  } finally {
-    submitting.value = false;
   }
 }
 </script>
@@ -195,14 +194,14 @@ async function handleSubmit() {
           </div>
 
           <div class="rounded-3xl bg-base-100 border border-base-200 shadow-sm p-4 sm:p-8">
-            <div v-if="submitted" role="status" class="alert alert-success mb-6">
+            <div v-if="submitted && successKey" role="status" class="alert alert-success mb-6">
               <CheckCircle2 class="w-5 h-5 shrink-0" />
-              <span>{{ t('quote.form.successMessage') }}</span>
+              <span>{{ translateKey(successKey) }}</span>
             </div>
 
-            <div v-if="submitErrorKey" role="alert" class="alert alert-error mb-6">
+            <div v-if="errorKey" role="alert" class="alert alert-error mb-6">
               <AlertCircle class="w-5 h-5 shrink-0" />
-              <span>{{ t(submitErrorKey) }}</span>
+              <span>{{ translateKey(errorKey) }}</span>
             </div>
 
             <form novalidate @submit.prevent="handleSubmit">

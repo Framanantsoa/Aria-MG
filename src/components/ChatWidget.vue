@@ -12,9 +12,13 @@ const props = defineProps({
   },
 });
 
+const isOpen = defineModel('isOpen', {
+  type: Boolean,
+  default: false,
+});
+
 const { t, locale } = useI18n();
 
-const isOpen = ref(false);
 const isHovered = ref(false);
 const isSending = ref(false);
 const tickBeat = ref(false);

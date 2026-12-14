@@ -573,6 +573,7 @@
         "otherLanguageRequired": "Please specify the other language.",
         "nameRequired": "Name is required.",
         "companyRequired": "Company is required.",
+        "phoneRequired": "Phone number is required.",
         "emailRequired": "Email address is required.",
         "emailInvalid": "Please enter a valid email address.",
         "phoneInvalidFormat": "Phone number must start with + followed by the country code and contain only digits (e.g. +261 34 00 000 00).",

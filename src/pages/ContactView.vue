@@ -3,6 +3,7 @@ import { useI18n } from 'vue-i18n';
 import SectionBlock from '../components/shared/SectionBlock.vue';
 import ContactInfoCard from '../components/contacts/ContactInfoCard.vue';
 import ContactFormCard from '../components/contacts/ContactFormCard.vue';
+import ReadyCard from '../components/shared/ReadyCard.vue';
 
 const { t } = useI18n();
 
@@ -24,5 +25,7 @@ const { t } = useI18n();
 
       </div>
     </SectionBlock>
+
+    <ReadyCard />
   </div>
 </template>

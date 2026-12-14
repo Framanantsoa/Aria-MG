@@ -8,6 +8,7 @@ import ChatWidget from '../components/ChatWidget.vue';
 const theme = useStorage('aria_theme', 'dark');
 const footerRef = ref(null);
 const isFooterOverlappingWidget = ref(false);
+const isChatOpen = ref(false);
 
 watch(
   theme,
@@ -23,7 +24,6 @@ function toggleTheme() {
 
 const isDarkTheme = computed(() => theme.value === 'dark');
 
-// Ajustez la valeur en pixels selon la hauteur réelle du ChatWidget + marge basse (ex: 96px)
 useIntersectionObserver(
   footerRef,
   (entries) => {
@@ -37,7 +37,9 @@ useIntersectionObserver(
   }
 );
 
-const showChatWidget = computed(() => !isFooterOverlappingWidget.value);
+const showChatWidget = computed(
+  () => isChatOpen.value || !isFooterOverlappingWidget.value
+);
 </script>
 
 <template>
@@ -63,7 +65,11 @@ const showChatWidget = computed(() => !isFooterOverlappingWidget.value);
       leave-from-class="opacity-100 translate-y-0 scale-100"
       leave-to-class="opacity-0 translate-y-3 scale-95 pointer-events-none"
     >
-      <ChatWidget v-if="showChatWidget" :is-dark-theme="isDarkTheme" />
+      <ChatWidget
+        v-show="showChatWidget"
+        v-model:is-open="isChatOpen"
+        :is-dark-theme="isDarkTheme"
+      />
     </Transition>
   </div>
 </template>

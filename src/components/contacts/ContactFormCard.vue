@@ -1,12 +1,22 @@
 <script setup>
-import { reactive, ref } from 'vue';
+import { reactive } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { Send, CheckCircle2, AlertCircle } from '@lucide/vue';
 import FormField from '../ui/FormField.vue';
 import { validateContactForm } from '../../validators/contactValidator.js';
+import { useContact } from '../../composables/useContact.js';
 
 const emit = defineEmits(['submitted']);
 const { t } = useI18n();
+
+const {
+  submitting,
+  submitted,
+  successKey,
+  errorKey,
+  resetStatus,
+  sendContact,
+} = useContact();
 
 const form = reactive({
   name: '',
@@ -27,11 +37,6 @@ const fieldErrors = reactive({
   message: '',
 });
 
-const submitting = ref(false);
-const submitted = ref(false);
-const successKey = ref('');
-const errorKey = ref('');
-
 function translateKey(key) {
   return key ? t(key) : '';
 }
@@ -49,14 +54,11 @@ function resetForm() {
   form.country = '';
   form.phone = '';
   form.message = '';
-  errorKey.value = '';
   resetFieldErrors();
 }
 
 async function handleSubmit() {
-  errorKey.value = '';
-  successKey.value = '';
-  submitted.value = false;
+  resetStatus();
   resetFieldErrors();
 
   const result = await validateContactForm(form);
@@ -65,24 +67,10 @@ async function handleSubmit() {
     return;
   }
 
-  submitting.value = true;
-
-  try {
-    // Appel endpoint API
-    await new Promise((resolve) => 
-      setTimeout(resolve, 600)
-    );
-
+  const response = await sendContact(result.data);
+  if (response.ok) {
     emit('submitted', result.data);
-    submitted.value = true;
-    successKey.value = 'contact.form.successMessage';
     resetForm();
-  } 
-  catch {
-    errorKey.value = 'contact.form.submitError';
-  } 
-  finally {
-    submitting.value = false;
   }
 }
 </script>
@@ -96,7 +84,7 @@ async function handleSubmit() {
       {{ t('contact.form.subheading') }}
     </p>
 
-    <div v-if="submitted" role="status" class="alert alert-success mt-6">
+    <div v-if="submitted && successKey" role="status" class="alert alert-success mt-6">
       <CheckCircle2 class="w-5 h-5 shrink-0" />
       <span>{{ translateKey(successKey) }}</span>
     </div>

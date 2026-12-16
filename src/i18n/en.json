@@ -1,0 +1,585 @@
+{
+  "nav": {
+    "home": "Home",
+    "solution": "Solutions",
+    "realisations": "Projects",
+    "about": "About",
+    "faq": "FAQ",
+    "homeAria": "ARIA — Home",
+    "menu": "Menu"
+  },
+  "seeMore": "See more",
+  "placeholder": {
+    "underConstruction": "Page under construction."
+  },
+  "theme": {
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "heroBadge": "ARIA — Digital Agency",
+  "homeTitle": "We build custom digital solutions for your business",
+  "homeSubtitle": "Web development, business platforms, branding and artificial intelligence.",
+  "selectedProjectsTitle": "Selected projects",
+  "selectedProjectsDesc": "Concrete projects, designed with ambition and attention to detail. Discover some recent collaborations.",
+  "visitSite": "Visit site",
+  "retry": "Retry",
+  "statusDone": "Completed",
+  "statusProgress": "In progress",
+  "error": "Failed to load data",
+  "footer": "ARIA — Digital Support. All rights reserved.",
+  "chat": {
+    "title": "ARIA Assistant",
+    "greeting": "Hello! I'm ARIA's assistant. I can provide information about our services, pricing, methodology, or guide you to a quote. How can I help you?",
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "close": "Close chat",
+    "openDark": "Open ARIA chat",
+    "openLight": "Open ARIA chat",
+    "buttonDark": "Chat with ARIA",
+    "buttonLight": "Chat with ARIA",
+    "typing": "Assistant is typing...",
+    "errorReply": "Sorry, the assistant is unavailable right now. Please try again or use the contact page."
+  },
+  "legal": {
+    "title": "Legal",
+    "notices": "Legal Notice",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "footerSection": {
+    "logoAlt": "ARIA",
+    "tagline": "Digital agency — Web development, branding, marketing & AI solutions",
+    "servicesTitle": "Our services",
+    "servicesList": {
+      "webMobile": "Web & Mobile Development",
+      "branding": "Branding & Graphic Design",
+      "marketing": "Digital Marketing & Social Media",
+      "aiAutomation": "Business Solutions (AI & Automation)"
+    },
+    "contactsTitle": "Our Contacts",
+    "emailLabel": "Email",
+    "phonesLabel": "Phone numbers",
+    "addressLabel": "Address",
+    "addressValue": "Madagascar"
+  },
+  "about": {
+    "aboutUsTitle": "About",
+    "aboutUsDesc": "Your trusted digital partner",
+    "missionTitle": "Our mission",
+    "missionDesc": "Make digital solutions accessible and high-performing for every business by combining technical expertise, creativity, and artificial intelligence.",
+    "visionTitle": "Our vision",
+    "visionDesc": "Become the benchmark for digital support in Madagascar, recognized for the quality of our deliverables and the closeness of our team.",
+    "teamTitle": "Our team",
+    "teamSubtitle": "Complementary specialists working together on your projects.",
+    "teamLocation": "Antsirabe, Madagascar",
+    "teamBadge": "25 talents",
+    "teamMotto": "25 talents, one shared ambition.",
+    "teamDesc": "A team of 25 experienced talents working in collaboration: developers, designers, marketers, and AI specialists.",
+    "teamImageAlt": "The ARIA team in Antsirabe, Madagascar",
+    "talkToTeam": "Talk to the team",
+    "valuesTitle": "Our values",
+    "valuesDesc": "The core principles guiding every project we deliver.",
+    "values": {
+      "creativity": "Creativity",
+      "excellence": "High standards",
+      "proximity": "Proximity",
+      "innovation": "Innovation",
+      "transparency": "Transparency",
+      "commitment": "Commitment"
+    },
+    "ctaTitle": "Ready to turn your vision into reality?",
+    "ctaQuote": "Request a quote",
+    "ctaContact": "Contact us"
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "pageDesc": "Let's talk about your digital project: direct contact details, WhatsApp, and message form.",
+    "whatsappButton": "Chat on WhatsApp",
+    "whatsappPrefill": "Hello ARIA, I would like to discuss a project.",
+    "info": {
+      "heading": "Contact details",
+      "subheading": "Reach out directly to our team through our communication channels.",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "addressLabel": "Address",
+      "addressValue": "Antsirabe, Madagascar",
+      "hoursLabel": "Hours",
+      "hoursValue": "Monday to Friday — 8:00 AM to 5:00 PM"
+    },
+    "form": {
+      "heading": "Send a message",
+      "subheading": "Fill out the form below and we will get back to you promptly.",
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "company": "Company",
+      "companyPlaceholder": "Your company name",
+      "email": "Email",
+      "emailPlaceholder": "you{'@'}example.com",
+      "country": "Country",
+      "countryPlaceholder": "E.g. Madagascar, France...",
+      "phone": "Phone",
+      "phonePlaceholder": "+261 ...",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your needs or project...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "requiredError": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "submitError": "An error occurred while sending your message. Please try again.",
+      "successMessage": "Your message has been sent. We will get back to you shortly."
+    }
+  },
+  "faqPage": {
+    "pageTitle": "Frequently Asked Questions",
+    "pageDesc": "Find answers to common questions about our services, quotes, pricing, and workflow.",
+    "askQuestion": "Ask a question",
+    "stillHaveQuestions": "Still have questions?",
+    "stillHaveQuestionsDesc": "Send us a message and our team will get back to you promptly."
+  },
+  "termsPage": {
+    "pageTitle": "Terms and Conditions",
+    "pageDesc": "Terms governing the use of aria-mg.com and the services provided by ARIA.",
+    "summaryLabel": "Terms and conditions table of contents",
+    "questionTitle": "Questions about our terms?",
+    "questionDesc": "Reach out to our team if you need clarification before starting your project.",
+    "items": {
+      "purpose": {
+        "title": "Purpose",
+        "body": "These terms govern the use of the aria-mg.com website and the services offered by ARIA. Placing an order implies unconditional acceptance of these terms."
+      },
+      "servicesPricing": {
+        "title": "Services and pricing",
+        "body": "Services are described in our service offerings. Pricing is provided via quote based on agreed scope, volume, and timelines. A detailed quote is issued before any project starts."
+      },
+      "deliveryTimes": {
+        "title": "Delivery timelines",
+        "body": "Indicated timelines are estimates and begin once the quote is approved and all required project materials (content, access, sign-offs) are received."
+      },
+      "intellectualProperty": {
+        "title": "Intellectual property",
+        "body": "Intellectual property rights for deliverables transfer to the client upon full payment. ARIA reserves the right to showcase the project in its portfolio unless agreed otherwise."
+      },
+      "liability": {
+        "title": "Limitation of liability",
+        "body": "ARIA cannot be held liable for indirect damages resulting from the use of the site or deliverables, particularly in the event of a service interruption caused by a third party."
+      }
+    }
+  },
+  "privacyPage": {
+    "pageTitle": "Privacy Policy",
+    "pageDesc": "How ARIA collects, uses, retains, and protects your personal data on aria-mg.com.",
+    "summaryLabel": "Privacy policy table of contents",
+    "questionTitle": "Questions about your personal data?",
+    "questionDesc": "Contact our team for any request regarding your information or your rights.",
+    "items": {
+      "collectedData": {
+        "title": "Collected data",
+        "body": "We only collect the data you voluntarily provide to us through the contact and quote forms: name, company, email, phone, country, as well as the content of your message."
+      },
+      "useOfData": {
+        "title": "Use of data",
+        "body": "These data are used solely to respond to your request, prepare a quote, and ensure follow-up of the business relationship. They are neither sold nor shared with third parties for prospecting purposes."
+      },
+      "retention": {
+        "title": "Retention",
+        "body": "The data are retained for the period necessary to process your request, then archived in accordance with current legal obligations."
+      },
+      "yourRights": {
+        "title": "Your rights",
+        "body": "You have the right to access, rectify, and delete your data. To exercise these rights, write to us at aria.madacom{'@'}gmail.com."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "This site only uses technical cookies necessary for its operation (display preferences, language). No advertising or third-party tracking cookies are placed without your consent."
+      }
+    }
+  },
+  "legalNoticePage": {
+    "pageTitle": "Legal Notice",
+    "pageDesc": "Legal information regarding the publisher of aria-mg.com, hosting, intellectual property, and liability.",
+    "summaryLabel": "Legal notice table of contents",
+    "questionTitle": "Need additional information?",
+    "questionDesc": "Contact our team directly for any legal or administrative inquiries.",
+    "items": {
+      "publisher": {
+        "title": "Site publisher",
+        "name": "ARIA — Digital Support",
+        "websiteLabel": "Website",
+        "emailLabel": "Email",
+        "phoneLabel": "Phone",
+        "addressLabel": "Address",
+        "addressValue": "Madagascar"
+      },
+      "hosting": {
+        "title": "Hosting",
+        "body": "The website is hosted by an IT management service provider. For any questions regarding hosting, please contact us at the address above."
+      },
+      "intellectualProperty": {
+        "title": "Intellectual property",
+        "body": "All content on this site (texts, logos, images, graphics, videos) is the exclusive property of ARIA or its partners. Any reproduction, even partial, is prohibited without prior authorization."
+      },
+      "liability": {
+        "title": "Liability",
+        "body": "ARIA strives to ensure the accuracy of the information published on this site, but cannot guarantee the absence of errors or omissions. The information is provided for reference only and does not constitute a contractual commitment."
+      }
+    }
+  },
+  "projectsPage": {
+    "pageTitle": "Projects",
+    "pageDesc": "Explore our delivered and ongoing projects across web & mobile development, branding, digital marketing, and enterprise solutions.",
+    "totalLabel": "{count} project(s) total",
+    "empty": "No projects available at the moment.",
+    "paginationLabel": "Projects pagination",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "ourServiceTitle": "Our Solutions & Expertise",
+  "ourServiceDesc": "Explore our four core service pillars designed to accelerate your digital growth.",
+  "solutions": {
+    "switcherLabel": "Select a service offer",
+    "discover": "More details",
+    "learnMore": "Learn more about this offer",
+    "ctaQuote": "Request a quote",
+    "ctaProjects": "View all our projects",
+    "tabs": {
+      "process": "Process",
+      "details": "Tools & benefits"
+    },
+    "sections": {
+      "tools": "Tools & technologies",
+      "benefits": "Key benefits",
+      "examples": "Project examples"
+    },
+    "items": {
+      "webMobile": {
+        "shortTitle": "Web & Mobile Development",
+        "title": "Web & Mobile Development",
+        "subtitle": "Modern, fast websites and applications built to convert.",
+        "highlights": [
+          "Professional showcase website",
+          "E-commerce store",
+          "Custom web application",
+          "Tailored business tool"
+        ],
+        "overview": "We build high-performing digital solutions combining aesthetics, functionality, and user experience. Every project is tailored to your business needs while ensuring optimal performance across all devices.",
+        "process": [
+          { "title": "Analysis & Strategy", "description": "Deep understanding of your needs and goals" },
+          { "title": "UX/UI Design", "description": "Intuitive and engaging interface design" },
+          { "title": "Development", "description": "Built with modern, reliable technologies" },
+          { "title": "Testing & Optimization", "description": "Quality assurance and performance tuning" },
+          { "title": "Deployment", "description": "Launch and production configuration" },
+          { "title": "Maintenance", "description": "Ongoing support and feature evolution" }
+        ],
+        "benefits": [
+          "Ultra-fast load times",
+          "Optimized responsive design",
+          "SEO built in from day one",
+          "Strengthened security",
+          "Guaranteed scalability",
+          "24/7 technical support"
+        ],
+        "examples": [
+          { "title": "Enterprise Portal", "summary": "Complete platform with employee management" },
+          { "title": "Premium E-commerce", "summary": "Storefront with secure checkout" },
+          { "title": "Mobile App", "summary": "Synced iOS and Android application" }
+        ]
+      },
+      "brandingDesign": {
+        "shortTitle": "Branding & Graphic Design",
+        "title": "Branding & Graphic Design",
+        "subtitle": "A strong visual identity for a memorable brand.",
+        "highlights": [
+          "Logo creation or redesign",
+          "Complete brand guidelines",
+          "Business cards, brochures, posters",
+          "Social media visuals"
+        ],
+        "overview": "We bring your brand identity to life through distinctive, cohesive design. Our creative approach blends marketing strategy with visual craft to strengthen your positioning with your audience.",
+        "process": [
+          { "title": "Brand Audit", "description": "Review of your current market positioning" },
+          { "title": "Art Direction", "description": "Definition of your visual universe" },
+          { "title": "Logo Creation", "description": "Designing a memorable brand mark" },
+          { "title": "Brand Guidelines", "description": "Building a complete identity system" },
+          { "title": "Applications", "description": "Adapting assets across all touchpoints" },
+          { "title": "Usage Guide", "description": "Playbook for consistent execution" }
+        ],
+        "benefits": [
+          "Unique, memorable identity",
+          "Consistency across every touchpoint",
+          "Adapted to every format",
+          "Built to evolve over time",
+          "Immediate visual impact",
+          "Stronger brand awareness"
+        ],
+        "examples": [
+          { "title": "Rebranding", "summary": "Full brand identity refresh" },
+          { "title": "Startup Identity", "summary": "End-to-end brand creation for launch" },
+          { "title": "Packaging", "summary": "Physical product packaging design" }
+        ]
+      },
+      "digitalMarketing": {
+        "shortTitle": "Digital Marketing & Social Media",
+        "title": "Digital Marketing & Social Media",
+        "subtitle": "More visibility, more clients, less wasted time.",
+        "highlights": [
+          "Social media management",
+          "Content creation",
+          "Ad campaigns",
+          "Tailored digital strategy"
+        ],
+        "overview": "We design and execute digital strategies that deliver measurable results. From engaging content to ad campaign optimization, we maximize your digital ROI.",
+        "process": [
+          { "title": "Digital Audit", "description": "Full review of your online presence" },
+          { "title": "Content Strategy", "description": "Editorial planning tailored to your goals" },
+          { "title": "Content Creation", "description": "Producing engaging assets" },
+          { "title": "Social Management", "description": "Community growth and engagement" },
+          { "title": "Ad Campaigns", "description": "Targeted, optimized paid campaigns" },
+          { "title": "Analytics & Reporting", "description": "Performance tracking and refinement" }
+        ],
+        "benefits": [
+          "Increased visibility",
+          "Qualified lead generation",
+          "Measurable ROI",
+          "Engaged community",
+          "Share-worthy content optimization",
+          "Sustainable organic growth"
+        ],
+        "examples": [
+          { "title": "LinkedIn Campaign", "summary": "Qualified B2B lead generation" },
+          { "title": "Instagram Strategy", "summary": "Audience and community growth" },
+          { "title": "Email Marketing", "summary": "Automated, personalized sequences" }
+        ]
+      },
+      "enterpriseAi": {
+        "shortTitle": "AI & Automation Solutions",
+        "title": "Enterprise Solutions (AI & Automation)",
+        "subtitle": "Boost efficiency with intelligent tools.",
+        "highlights": [
+          "Process automation",
+          "Internal tools & dashboards",
+          "API & system integrations"
+        ],
+        "overview": "We design and deploy AI and automation solutions that transform business workflows. From lightweight automation to applied generative AI, we help you scale productivity.",
+        "process": [
+          { "title": "Process Audit", "description": "Identifying high-impact workflow bottlenecks" },
+          { "title": "Solution Design", "description": "Technical architecture of the system" },
+          { "title": "AI Development", "description": "Integrating AI models and capabilities" },
+          { "title": "Automation", "description": "Building automated workflows" },
+          { "title": "Team Enablement", "description": "Hands-on onboarding and adoption" },
+          { "title": "Continuous Optimization", "description": "Data-driven refinement over time" }
+        ],
+        "benefits": [
+          "Lower operational costs",
+          "Fewer manual errors",
+          "24/7 productivity gains",
+          "Data-driven decisions",
+          "Automatic scalability",
+          "Continuous innovation"
+        ],
+        "examples": [
+          { "title": "Support Chatbot", "summary": "24/7 automated customer assistance" },
+          { "title": "HR Automation", "summary": "Streamlined hiring workflows" },
+          { "title": "AI Dashboard", "summary": "Predictive analytics dashboards" }
+        ]
+      }
+    }
+  },
+  "video": {
+    "play": "Play video",
+    "pause": "Pause video"
+  },
+  "projectDetail": {
+    "fallbackTitle": "Project details",
+    "backToProjects": "Back to projects",
+    "translating": "Translating...",
+    "notFound": "This project could not be found or is no longer published.",
+    "overviewTitle": "Project overview",
+    "objectiveTitle": "Main objective",
+    "challengeTitle": "The challenge",
+    "approachTitle": "Our approach",
+    "goalsTitle": "Key goals",
+    "solutionsTitle": "Implemented solutions",
+    "resultsTitle": "Results & outcomes",
+    "metaTitle": "Project summary",
+    "clientLabel": "Client",
+    "statusLabel": "Status",
+    "durationLabel": "Duration",
+    "servicesLabel": "Services",
+    "technologiesLabel": "Technologies",
+    "ctaTitle": "Have a similar project in mind?",
+    "ctaDesc": "Let’s discuss your requirements to build a tailored solution.",
+    "ctaButton": "Discuss your project"
+  },
+  "homePage": {
+    "whyAria": {
+      "eyebrow": "WHY ARIA",
+      "title": "One agency, all your digital expertise",
+      "description": "We bring development, design, marketing, and artificial intelligence under one roof so you don't have to juggle multiple vendors.",
+      "items": {
+        "multidisciplinaryTeam": {
+          "title": "Multidisciplinary team",
+          "description": "25 specialists in development, design, marketing, and data working together on your project."
+        },
+        "endToEndSupport": {
+          "title": "End-to-end support",
+          "description": "From initial discovery to post-launch follow-up: a single point of contact from start to finish."
+        },
+        "builtToConvert": {
+          "title": "Built to convert",
+          "description": "Fast, responsive interfaces engineered for search visibility right from the design stage."
+        },
+        "provenTechnologies": {
+          "title": "Proven technologies",
+          "description": "React, Next.js, Node.js, TypeScript, and the AI tools best suited to your needs."
+        },
+        "onTimeDelivery": {
+          "title": "On-time delivery",
+          "description": "A clear roadmap from day one and regular check-ins so you're never left in the dark."
+        },
+        "fullTransparency": {
+          "title": "Full transparency",
+          "description": "Detailed quotes, written scope, and zero surprises along the way."
+        }
+      }
+    },
+    "method": {
+      "eyebrow": "OUR METHOD",
+      "title": "A simple, transparent process",
+      "description": "Five clear steps, from our first conversation to continuous improvement of your results.",
+      "steps": {
+        "analysisStrategy": {
+          "title": "Discovery & strategy",
+          "description": "We take the time to understand your goals and build a tailor-made strategy."
+        },
+        "designWireframe": {
+          "title": "Design & wireframing",
+          "description": "We craft interactive prototypes that preview the final product."
+        },
+        "development": {
+          "title": "Development",
+          "description": "We build robust, high-performing, and secure solutions."
+        },
+        "launch": {
+          "title": "Launch",
+          "description": "Deployment, go-live, and quality assurance across all devices."
+        },
+        "trackingOptimization": {
+          "title": "Tracking & optimization",
+          "description": "Ongoing support to optimize your performance over time."
+        }
+      }
+    },
+    "stats": {
+      "eyebrow": "BY THE NUMBERS",
+      "title": "ARIA in numbers",
+      "items": {
+        "deliveredProjects": {
+          "label": "DELIVERED PROJECTS"
+        },
+        "teamTalents": {
+          "label": "TEAM MEMBERS"
+        },
+        "trustedCompanies": {
+          "label": "COMPANIES TRUST US"
+        },
+        "supportAvailability": {
+          "label": "SUPPORT AVAILABILITY"
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "OUR CLIENTS",
+      "title": "Clients from all sectors"
+    },
+    "testimonials": {
+      "eyebrow": "CLIENT TESTIMONIALS",
+      "title": "What our clients say",
+      "description": "Our best ambassadors are our clients. Here is what they say about working with ARIA.",
+      "items": {
+        "ericRaby": {
+          "quote": "“ARIA completely modernized our brand image. Our new website finally inspires real confidence in our clients. The team is attentive and very responsive.”",
+          "role": "ARIA Client",
+          "author": "ERIC RABY"
+        },
+        "cgepro": {
+          "quote": "“We needed a reliable partner to structure our digital communication. ARIA guided us from A to Z with genuine, practical recommendations.”",
+          "role": "ARIA Client",
+          "author": "CGEPRO"
+        },
+        "marqueLocale": {
+          "quote": "“From the logo to social media, everything is cohesive. We finally have an identity that truly reflects who we are.”",
+          "role": "ARIA Client",
+          "author": "LOCAL BRAND"
+        }
+      }
+    }
+  },
+  "quote": {
+    "title": "Request a Quote — ARIA",
+    "description": "Share your project scope, target languages, and contact details to get a tailored quote from ARIA.",
+    "badge": "Tailored Quote",
+    "heading": "Request a Quote",
+    "subheading": "Complete these 3 steps so we can scope your project accurately.",
+    "stepLabel": "Step {step}/{total}",
+    "steps": {
+      "need": "Need",
+      "languages": "Languages",
+      "contact": "Contact Info"
+    },
+    "actions": {
+      "previous": "Previous",
+      "next": "Next",
+      "submit": "Submit Request",
+      "submitting": "Sending..."
+    },
+    "form": {
+      "service": "Requested service",
+      "servicePlaceholder": "Select a service",
+      "services": {
+        "dev": "Web & Mobile Development",
+        "branding": "Branding & Graphic Design",
+        "marketing": "Digital Marketing & Social Media",
+        "ia": "Ai & Automation Solutions"
+      },
+      "description": "Project description",
+      "descriptionPlaceholder": "Describe your goals, key features, and target timeline...",
+      "languagesLabel": "Project languages",
+      "languages": {
+        "fr": "FR",
+        "en": "EN",
+        "mg": "MG",
+        "es": "ES",
+        "other": "Other"
+      },
+      "otherLanguage": "Specify other language",
+      "otherLanguagePlaceholder": "e.g., German, Italian...",
+      "details": "Additional details",
+      "detailsPlaceholder": "Technical constraints, integrations, rough budget, or notes...",
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "company": "Company",
+      "companyPlaceholder": "Your company or organization",
+      "email": "Email",
+      "emailPlaceholder": "you{'@'}company.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+261 ...",
+      "country": "Country",
+      "countryPlaceholder": "Madagascar, France...",
+      "successMessage": "Your quote request has been sent. Our team will get back to you shortly.",
+      "errors": {
+        "serviceRequired": "Please select a service.",
+        "descriptionRequired": "Please describe your project.",
+        "languagesRequired": "Please select at least one language.",
+        "otherLanguageRequired": "Please specify the other language.",
+        "nameRequired": "Name is required.",
+        "companyRequired": "Company is required.",
+        "phoneRequired": "Phone number is required.",
+        "emailRequired": "Email address is required.",
+        "emailInvalid": "Please enter a valid email address.",
+        "phoneInvalidFormat": "Phone number must start with + followed by the country code and contain only digits (e.g. +261 34 00 000 00).",
+        "phoneMinLength": "Phone number must contain between 8 and 15 digits.", 
+        "submitError": "An error occurred while submitting your request. Please try again."
+      }
+    }
+  }
+}

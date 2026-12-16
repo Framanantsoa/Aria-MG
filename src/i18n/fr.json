@@ -1,0 +1,585 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "solution": "Solutions",
+    "realisations": "Réalisations",
+    "about": "À propos",
+    "faq": "FAQ",
+    "homeAria": "ARIA — Accueil",
+    "menu": "Menu"
+  },
+  "seeMore": "Voir plus",
+  "placeholder": {
+    "underConstruction": "Page en cours de construction."
+  },
+  "theme": {
+    "switchToLight": "Passer en thème clair",
+    "switchToDark": "Passer en thème sombre"
+  },
+  "heroBadge": "ARIA — Agence digitale",
+  "homeTitle": "Nous concevons vos solutions digitales sur mesure",
+  "homeSubtitle": "Développement web, applications métiers, branding et intelligence artificielle.",
+  "selectedProjectsTitle": "Projets sélectionnés",
+  "selectedProjectsDesc": "Des projets concrets, conçus avec ambition et attention aux détails. Découvrez quelques collaborations récentes.",
+  "visitSite": "Voir le site",
+  "retry": "Réessayer",
+  "statusDone": "Terminé",
+  "statusProgress": "En cours",
+  "error": "Impossible de charger les données",
+  "footer": "ARIA — Accompagnement Digital. Tous droits réservés.",
+  "chat": {
+    "title": "ARIA Assistant",
+    "greeting": "Bonjour ! Je suis l'assistant d'ARIA. Je peux vous renseigner sur nos services, nos tarifs, notre méthode ou vous orienter vers un devis. Comment puis-je vous aider ?",
+    "placeholder": "Écrire un message...",
+    "send": "Envoyer",
+    "close": "Fermer le chat",
+    "openDark": "Ouvrir la discussion",
+    "openLight": "Ouvrir la discussion",
+    "buttonDark": "Discuter avec ARIA",
+    "buttonLight": "Discuter avec ARIA",
+    "typing": "L'assistant écrit...",
+    "errorReply": "Désolé, impossible de joindre l'assistant pour le moment. Réessayez ou passez par la page contact."
+  },
+  "legal": {
+    "title": "Informations légales",
+    "notices": "Mentions légales",
+    "privacy": "Confidentialité",
+    "terms": "Conditions générales"
+  },
+  "footerSection": {
+    "logoAlt": "ARIA",
+    "tagline": "Agence digitale — Développement web, branding, marketing & solutions IA",
+    "servicesTitle": "Nos services",
+    "servicesList": {
+      "webMobile": "Développement Web & Mobile",
+      "branding": "Branding & Design Graphique",
+      "marketing": "Marketing Digital & Réseaux Sociaux",
+      "aiAutomation": "Solutions Entreprises (IA & Automatisation)"
+    },
+    "contactsTitle": "Nos contacts",
+    "emailLabel": "Email",
+    "phonesLabel": "Téléphones",
+    "addressLabel": "Adresse",
+    "addressValue": "Madagascar"
+  },
+  "ourServiceTitle": "Nos services",
+  "ourServiceDesc": "Quatre domaines d'expertise pour couvrir l'ensemble de votre présence numérique.",
+  "about": {
+    "aboutUsTitle": "À propos de nous",
+    "aboutUsDesc": "Votre partenaire digital de confiance",
+    "missionTitle": "Notre mission",
+    "missionDesc": "Rendre le digital accessible et performant pour chaque entreprise, en combinant expertise technique, créativité et intelligence artificielle.",
+    "visionTitle": "Notre vision",
+    "visionDesc": "Devenir la référence de l'accompagnement digital à Madagascar, reconnue pour la qualité de ses livrables et la proximité de son équipe.",
+    "teamTitle": "Notre équipe",
+    "teamSubtitle": "Des profils complémentaires réunis autour de vos projets.",
+    "teamLocation": "Antsirabe, Madagascar",
+    "teamBadge": "25 talents",
+    "teamMotto": "25 talents, une même ambition.",
+    "teamDesc": "Une équipe de 25 talents expérimentés travaillant en collaboration : développeurs, designers, marketeurs et spécialistes IA.",
+    "teamImageAlt": "L'équipe ARIA à Antsirabe, Madagascar",
+    "talkToTeam": "Parler à l'équipe",
+    "valuesTitle": "Nos valeurs",
+    "valuesDesc": "Les principes qui guident chacun de nos accompagnements au quotidien.",
+    "values": {
+      "creativity": "Créativité",
+      "excellence": "Exigence",
+      "proximity": "Proximité",
+      "innovation": "Innovation",
+      "transparency": "Transparence",
+      "commitment": "Engagement"
+    },
+    "ctaTitle": "Prêt à transformer votre vision en réalité ?",
+    "ctaQuote": "Demander un devis",
+    "ctaContact": "Nous contacter"
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "pageDesc": "Parlons de votre projet digital : coordonnées directes, WhatsApp et formulaire de message.",
+    "whatsappButton": "Discuter sur WhatsApp",
+    "whatsappPrefill": "Bonjour ARIA, je souhaiterais échanger au sujet d'un projet.",
+    "info": {
+      "heading": "Nos coordonnées",
+      "subheading": "Retrouvez nos canaux directs pour échanger avec notre équipe.",
+      "emailLabel": "Email",
+      "phoneLabel": "Téléphone",
+      "addressLabel": "Adresse",
+      "addressValue": "Antsirabe, Madagascar",
+      "hoursLabel": "Horaires",
+      "hoursValue": "Lundi au vendredi — 8h00 à 17h00"
+    },
+    "form": {
+      "heading": "Envoyer un message",
+      "subheading": "Remplissez ce formulaire et nous vous répondrons rapidement.",
+      "name": "Nom",
+      "namePlaceholder": "Votre nom complet",
+      "company": "Entreprise",
+      "companyPlaceholder": "Nom de votre entreprise",
+      "email": "Email",
+      "emailPlaceholder": "vous{'@'}exemple.com",
+      "country": "Pays",
+      "countryPlaceholder": "Ex. Madagascar, France...",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+261 ...",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez votre besoin ou votre projet...",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "requiredError": "Ce champ est obligatoire.",
+      "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+      "submitError": "Une erreur est survenue lors de l'envoi. Veuillez réessayer.",
+      "successMessage": "Votre message a bien été envoyé. Notre équipe vous répondra dès que possible."
+    }
+  },
+  "faqPage": {
+    "pageTitle": "Questions fréquentes",
+    "pageDesc": "Retrouvez les réponses aux questions fréquentes sur nos services, devis, tarifs et méthodes de travail.",
+    "askQuestion": "Poser une question",
+    "stillHaveQuestions": "Vous avez d'autres questions ?",
+    "stillHaveQuestionsDesc": "Écrivez-nous directement et notre équipe vous répondra rapidement."
+  },
+  "termsPage": {
+    "pageTitle": "Conditions générales",
+    "pageDesc": "Conditions régissant l'utilisation du site aria-mg.com et les prestations proposées par ARIA.",
+    "summaryLabel": "Sommaire des conditions générales",
+    "questionTitle": "Une question sur nos conditions ?",
+    "questionDesc": "Contactez notre équipe pour toute précision avant le démarrage de votre projet.",
+    "items": {
+      "purpose": {
+        "title": "Objet",
+        "body": "Les présentes conditions régissent l'utilisation du site aria-mg.com et les prestations proposées par ARIA. Toute commande implique l'acceptation sans réserve des présentes conditions."
+      },
+      "servicesPricing": {
+        "title": "Prestations et tarifs",
+        "body": "Les prestations sont décrites dans nos offres de service. Les tarifs sont établis sur devis, en fonction du périmètre, du volume et des délais convenus. Un devis détaillé est remis avant tout démarrage de projet."
+      },
+      "deliveryTimes": {
+        "title": "Délais de livraison",
+        "body": "Les délais indiqués sont donnés à titre estimatif et courent à compter de la validation du devis et de la réception des éléments nécessaires au projet (contenu, accès, validations)."
+      },
+      "intellectualProperty": {
+        "title": "Propriété intellectuelle",
+        "body": "Les droits de propriété intellectuelle des livrables sont transférés au client après paiement intégral. ARIA se réserve le droit de présenter le projet dans son portfolio, sauf clause contraire."
+      },
+      "liability": {
+        "title": "Limitation de responsabilité",
+        "body": "ARIA ne saurait être tenue responsable des dommages indirects résultant de l'utilisation du site ou des livrables, notamment en cas d'interruption de service imputable à un tiers."
+      }
+    }
+  },
+  "privacyPage": {
+    "pageTitle": "Politique de confidentialité",
+    "pageDesc": "Comment ARIA collecte, utilise, conserve et protège vos données personnelles sur aria-mg.com.",
+    "summaryLabel": "Sommaire de la politique de confidentialité",
+    "questionTitle": "Une question sur ces informations ?",
+    "questionDesc": "Contactez notre équipe pour toute demande relative à vos informations ou à vos droits.",
+    "items": {
+      "collectedData": {
+        "title": "Données collectées",
+        "body": "Nous collectons uniquement les données que vous nous fournissez volontairement via les formulaires de contact et de devis : nom, entreprise, email, téléphone, pays, ainsi que le contenu de votre message."
+      },
+      "useOfData": {
+        "title": "Utilisation des données",
+        "body": "Ces données sont utilisées uniquement pour répondre à votre demande, établir un devis et assurer le suivi de la relation commerciale. Elles ne sont ni vendues ni partagées avec des tiers à des fins de prospection."
+      },
+      "retention": {
+        "title": "Conservation",
+        "body": "Les données sont conservées pendant la durée nécessaire au traitement de votre demande, puis archivées conformément aux obligations légales en vigueur."
+      },
+      "yourRights": {
+        "title": "Vos droits",
+        "body": "Vous disposez d'un droit d'accès, de rectification et de suppression de vos données. Pour exercer ces droits, écrivez-nous à aria.madacom{'@'}gmail.com."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "Ce site utilise uniquement des cookies techniques nécessaires à son fonctionnement (préférences d'affichage, langue). Aucun cookie publicitaire ou de suivi tiers n'est déposé sans votre consentement."
+      }
+    }
+  },
+  "legalNoticePage": {
+    "pageTitle": "Mentions légales",
+    "pageDesc": "Informations légales relatives à l'éditeur du site aria-mg.com, à l'hébergement, à la propriété intellectuelle et à la responsabilité.",
+    "summaryLabel": "Sommaire des mentions légales",
+    "questionTitle": "Besoin d'une information complémentaire ?",
+    "questionDesc": "Contactez directement notre équipe pour toute question juridique ou administrative.",
+    "items": {
+      "publisher": {
+        "title": "Éditeur du site",
+        "name": "ARIA — Accompagnement Digital",
+        "websiteLabel": "Site",
+        "emailLabel": "Email",
+        "phoneLabel": "Téléphone",
+        "addressLabel": "Adresse",
+        "addressValue": "Madagascar"
+      },
+      "hosting": {
+        "title": "Hébergement",
+        "body": "Le site est hébergé par un prestataire d'infogérance. Pour toute question relative à l'hébergement, contactez-nous à l'adresse indiquée ci-dessus."
+      },
+      "intellectualProperty": {
+        "title": "Propriété intellectuelle",
+        "body": "L'ensemble des contenus de ce site (textes, logos, images, graphismes, vidéos) est la propriété exclusive d'ARIA ou de ses partenaires. Toute reproduction, même partielle, est interdite sans autorisation préalable."
+      },
+      "liability": {
+        "title": "Responsabilité",
+        "body": "ARIA s'efforce d'assurer l'exactitude des informations publiées sur ce site, sans pouvoir garantir l'absence d'erreurs ou d'omissions. Les informations sont fournies à titre indicatif et ne constituent pas un engagement contractuel."
+      }
+    }
+  },
+  "projectsPage": {
+    "pageTitle": "Réalisations",
+    "pageDesc": "Découvrez nos projets livrés et en cours en développement web & mobile, branding, marketing digital et solutions entreprise.",
+    "totalLabel": "{count} projet(s) au total",
+    "empty": "Aucun projet disponible pour le moment.",
+    "paginationLabel": "Pagination des projets",
+    "prev": "Précédent",
+    "next": "Suivant"
+  },
+  "solutions": {
+    "switcherLabel": "Sélectionner une offre",
+    "discover": "Plus de détails",
+    "learnMore": "En savoir plus sur cette offre",
+    "ctaQuote": "Demander un devis",
+    "ctaProjects": "Voir toutes nos réalisations",
+    "tabs": {
+      "process": "Processus",
+      "details": "Outils & bénéfices"
+    },
+    "sections": {
+      "tools": "Outils & technologies",
+      "benefits": "Les bénéfices",
+      "examples": "Exemples de projets"
+    },
+    "items": {
+      "webMobile": {
+        "shortTitle": "Développement Web & Mobile",
+        "title": "Développement Web & Mobile",
+        "subtitle": "Des sites et applications modernes, rapides et pensés pour convertir.",
+        "highlights": [
+          "Site vitrine professionnel",
+          "Site e-commerce",
+          "Application web sur-mesure",
+          "Outil métier personnalisé"
+        ],
+        "overview": "Nous créons des solutions digitales performantes qui allient esthétique, fonctionnalité et expérience utilisateur. Chaque projet est conçu pour répondre spécifiquement à vos besoins métier tout en garantissant une performance optimale sur tous les appareils.",
+        "process": [
+          { "title": "Analyse & Stratégie", "description": "Compréhension approfondie de vos besoins et objectifs" },
+          { "title": "Design UX/UI", "description": "Création d'interfaces intuitives et engageantes" },
+          { "title": "Développement", "description": "Codage avec les technologies les plus récentes" },
+          { "title": "Tests & Optimisation", "description": "Assurance qualité et performances" },
+          { "title": "Déploiement", "description": "Mise en ligne et configuration" },
+          { "title": "Maintenance", "description": "Support continu et évolutions" }
+        ],
+        "benefits": [
+          "Temps de chargement ultra-rapide",
+          "Design responsive optimisé",
+          "SEO intégré dès la conception",
+          "Sécurité renforcée",
+          "Évolutivité garantie",
+          "Support technique 24/7"
+        ],
+        "examples": [
+          { "title": "Portail entreprise", "summary": "Solution complète avec gestion des employés" },
+          { "title": "E-commerce premium", "summary": "Plateforme avec paiement sécurisé" },
+          { "title": "Application mobile", "summary": "App iOS et Android synchronisée" }
+        ]
+      },
+      "brandingDesign": {
+        "shortTitle": "Branding & Design Graphique",
+        "title": "Branding & Design Graphique",
+        "subtitle": "Une identité visuelle forte pour une marque mémorable.",
+        "highlights": [
+          "Création ou refonte de logo",
+          "Charte graphique complète",
+          "Cartes de visite, plaquettes, affiches",
+          "Visuels pour réseaux sociaux"
+        ],
+        "overview": "Nous donnons vie à votre identité de marque à travers des designs distinctifs et cohérents. Notre approche créative associe stratégie marketing et design pour renforcer votre positionnement auprès de votre audience.",
+        "process": [
+          { "title": "Audit de Marque", "description": "Analyse de votre positionnement actuel" },
+          { "title": "Direction Artistique", "description": "Définition de l'univers visuel" },
+          { "title": "Création Logo", "description": "Design d'un symbole mémorable" },
+          { "title": "Charte Graphique", "description": "Développement de l'identité complète" },
+          { "title": "Applications", "description": "Adaptation sur tous supports" },
+          { "title": "Guide d'Utilisation", "description": "Manuel pour une utilisation cohérente" }
+        ],
+        "benefits": [
+          "Identité unique et mémorable",
+          "Cohérence sur tous supports",
+          "Adaptation à tous formats",
+          "Évolution dans le temps",
+          "Impact visuel immédiat",
+          "Renforcement de la notoriété"
+        ],
+        "examples": [
+          { "title": "Rebranding", "summary": "Rafraîchissement complet d'identité" },
+          { "title": "Identité Startup", "summary": "Création de A à Z pour lancement" },
+          { "title": "Packaging", "summary": "Design de produits physiques" }
+        ]
+      },
+      "digitalMarketing": {
+        "shortTitle": "Marketing Digital & Réseaux Sociaux",
+        "title": "Marketing Digital & Réseaux Sociaux",
+        "subtitle": "Plus de visibilité, plus de clients, moins de perte de temps.",
+        "highlights": [
+          "Gestion de réseaux sociaux",
+          "Création de contenu",
+          "Campagnes publicitaires",
+          "Stratégie digitale sur mesure"
+        ],
+        "overview": "Nous développons et exécutons des stratégies digitales qui génèrent des résultats mesurables. De la création de contenu engageant à l'optimisation des campagnes publicitaires, nous maximisons votre ROI digital.",
+        "process": [
+          { "title": "Audit Digital", "description": "Analyse complète de votre présence en ligne" },
+          { "title": "Stratégie Contenu", "description": "Planification éditoriale adaptée" },
+          { "title": "Création de Contenu", "description": "Production de contenus engageants" },
+          { "title": "Gestion Réseaux", "description": "Animation et communauté" },
+          { "title": "Campagnes Pub", "description": "Publicités ciblées et optimisées" },
+          { "title": "Analyse & Reporting", "description": "Suivi des performances et ajustements" }
+        ],
+        "benefits": [
+          "Visibilité accrue",
+          "Lead generation qualifiée",
+          "ROI mesurable",
+          "Communauté engagée",
+          "Contenu viral optimisé",
+          "Croissance organique"
+        ],
+        "examples": [
+          { "title": "Campagne LinkedIn", "summary": "Génération de leads B2B qualifiés" },
+          { "title": "Stratégie Instagram", "summary": "Développement de communauté" },
+          { "title": "Email Marketing", "summary": "Automation et personnalisation" }
+        ]
+      },
+      "enterpriseAi": {
+        "shortTitle": "Solutions IA & Automatisation",
+        "title": "Solutions Entreprises (IA & Automatisation)",
+        "subtitle": "Gagnez en efficacité grâce à des outils intelligents.",
+        "highlights": [
+          "Automatisation des processus",
+          "Outils internes & tableaux de bord",
+          "Intégration d'API et systèmes"
+        ],
+        "overview": "Nous concevons et implémentons des solutions d'intelligence artificielle et d'automatisation qui transforment vos processus métier. De la simple automatisation à l'IA générative avancée, nous optimisons votre productivité.",
+        "process": [
+          { "title": "Diagnostic Processus", "description": "Identification des points d'optimisation" },
+          { "title": "Conception Solution", "description": "Architecture technique de la solution" },
+          { "title": "Développement IA", "description": "Intégration des modèles d'IA" },
+          { "title": "Automatisation", "description": "Création des workflows automatisés" },
+          { "title": "Formation Équipe", "description": "Accompagnement à l'adoption" },
+          { "title": "Optimisation Continue", "description": "Amélioration basée sur les données" }
+        ],
+        "benefits": [
+          "Réduction des coûts opérationnels",
+          "Élimination des erreurs humaines",
+          "Gains de productivité 24/7",
+          "Décisions data-driven",
+          "Scalabilité automatique",
+          "Innovation continue"
+        ],
+        "examples": [
+          { "title": "Chatbot Support", "summary": "Assistance client automatisée 24/7" },
+          { "title": "Automatisation RH", "summary": "Gestion des processus recrutement" },
+          { "title": "Dashboard IA", "summary": "Tableaux de bord prédictifs" }
+        ]
+      }
+    }
+  },
+  "video": {
+    "play": "Lire la vidéo",
+    "pause": "Mettre la vidéo en pause"
+  },
+  "projectDetail": {
+    "fallbackTitle": "Détail du projet",
+    "backToProjects": "Retour aux réalisations",
+    "translating": "Traduction en cours...",
+    "notFound": "Ce projet est introuvable ou n’est plus publié.",
+    "overviewTitle": "Présentation du projet",
+    "objectiveTitle": "Objectif principal",
+    "challengeTitle": "Le défi",
+    "approachTitle": "Notre approche",
+    "goalsTitle": "Objectifs clés",
+    "solutionsTitle": "Solutions mises en œuvre",
+    "resultsTitle": "Résultats & bénéfices",
+    "metaTitle": "Fiche projet",
+    "clientLabel": "Client",
+    "statusLabel": "Statut",
+    "durationLabel": "Durée",
+    "servicesLabel": "Services",
+    "technologiesLabel": "Technologies",
+    "ctaTitle": "Un projet similaire en tête ?",
+    "ctaDesc": "Échangeons sur vos besoins pour concevoir une solution adaptée.",
+    "ctaButton": "Discuter de votre projet"
+  },
+  "homePage": {
+    "whyAria": {
+      "eyebrow": "POURQUOI ARIA",
+      "title": "Une agence, toutes vos expertises digitales",
+      "description": "Nous réunissons développement, design, marketing et intelligence artificielle sous un même toit pour vous éviter de multiplier les prestataires.",
+      "items": {
+        "multidisciplinaryTeam": {
+          "title": "Équipe pluridisciplinaire",
+          "description": "25 talents en développement, design, marketing et data qui travaillent ensemble sur votre projet."
+        },
+        "endToEndSupport": {
+          "title": "Accompagnement de A à Z",
+          "description": "De l'analyse initiale au suivi post-lancement : un seul interlocuteur du début à la fin."
+        },
+        "builtToConvert": {
+          "title": "Pensé pour convertir",
+          "description": "Des interfaces rapides, responsives et optimisées pour le référencement dès la conception."
+        },
+        "provenTechnologies": {
+          "title": "Technologies éprouvées",
+          "description": "React, Next.js, Node.js, TypeScript et les outils d'IA les plus adaptés à votre besoin."
+        },
+        "onTimeDelivery": {
+          "title": "Délais tenus",
+          "description": "Un planning clair dès le départ et des points réguliers pour ne jamais être dans le flou."
+        },
+        "fullTransparency": {
+          "title": "Transparence totale",
+          "description": "Devis détaillé, périmètre écrit, aucune surprise en cours de route."
+        }
+      }
+    },
+    "method": {
+      "eyebrow": "NOTRE MÉTHODE",
+      "title": "Un process simple et transparent",
+      "description": "Cinq étapes claires, du premier échange à l'amélioration continue de vos résultats.",
+      "steps": {
+        "analysisStrategy": {
+          "title": "Analyse & stratégie",
+          "description": "Nous prenons le temps de comprendre vos enjeux pour bâtir une stratégie sur-mesure."
+        },
+        "designWireframe": {
+          "title": "Conception & maquette",
+          "description": "Nous créons des maquettes interactives qui préfigurent le résultat final."
+        },
+        "development": {
+          "title": "Développement",
+          "description": "Nous développons des solutions robustes, performantes et sécurisées."
+        },
+        "launch": {
+          "title": "Lancement",
+          "description": "Déploiement, mise en ligne et contrôle qualité sur tous les appareils."
+        },
+        "trackingOptimization": {
+          "title": "Suivi & optimisation",
+          "description": "Un accompagnement continu pour optimiser vos performances dans la durée."
+        }
+      }
+    },
+    "stats": {
+      "eyebrow": "EN CHIFFRES",
+      "title": "ARIA en chiffres",
+      "items": {
+        "deliveredProjects": {
+          "label": "PROJETS LIVRÉS"
+        },
+        "teamTalents": {
+          "label": "TALENTS DANS L'ÉQUIPE"
+        },
+        "trustedCompanies": {
+          "label": "ENTREPRISES NOUS FONT CONFIANCE"
+        },
+        "supportAvailability": {
+          "label": "DISPONIBILITÉ SUPPORT"
+        }
+      }
+    },
+    "clients": {
+      "eyebrow": "NOS CLIENTS",
+      "title": "Clients de tous secteurs"
+    },
+    "testimonials": {
+      "eyebrow": "TÉMOIGNAGES CLIENTS",
+      "title": "Témoignages de nos clients",
+      "description": "Nos meilleurs ambassadeurs sont nos clients. Voici ce qu'ils disent de leur collaboration avec ARIA.",
+      "items": {
+        "ericRaby": {
+          "quote": "« ARIA a complètement modernisé notre image. Notre nouveau site inspire enfin confiance à nos clients. L'équipe est à l'écoute et très réactive. »",
+          "role": "Client ARIA",
+          "author": "ERIC RABY"
+        },
+        "cgepro": {
+          "quote": "« Nous avions besoin d'un partenaire sérieux pour structurer notre communication digitale. ARIA nous a guidés de A à Z, avec de vraies propositions. »",
+          "role": "Client ARIA",
+          "author": "CGEPRO"
+        },
+        "marqueLocale": {
+          "quote": "« Du logo aux réseaux sociaux, tout est cohérent. Nous avons enfin une identité qui nous ressemble. »",
+          "role": "Client ARIA",
+          "author": "MARQUE LOCALE"
+        }
+      }
+    }
+  },
+  "quote": {
+    "title": "Demande de devis — ARIA",
+    "description": "Décrivez votre projet digital, les langues cibles et vos coordonnées pour recevoir un devis personnalisé avec ARIA.",
+    "badge": "Devis personnalisé",
+    "heading": "Demander un devis",
+    "subheading": "Complétez ces 3 étapes pour nous aider à cadrer votre besoin.",
+    "stepLabel": "Étape {step}/{total}",
+    "steps": {
+      "need": "Besoin",
+      "languages": "Langues",
+      "contact": "Coordonnées"
+    },
+    "actions": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours..."
+    },
+    "form": {
+      "service": "Service souhaité",
+      "servicePlaceholder": "Sélectionnez un service",
+      "services": {
+        "dev": "Développement web & mobile",
+        "branding": "Branding & Design Graphique",
+        "marketing": "Marketing Digital & Réseaux Sociaux",
+        "ia": "Solutions IA & Automatisation"
+      },
+      "description": "Description du projet",
+      "descriptionPlaceholder": "Décrivez les objectifs, fonctionnalités attendues et échéances...",
+      "languagesLabel": "Langues du projet",
+      "languages": {
+        "fr": "FR",
+        "en": "EN",
+        "mg": "MG",
+        "es": "ES",
+        "other": "Autre"
+      },
+      "otherLanguage": "Précisez l'autre langue",
+      "otherLanguagePlaceholder": "Ex. : Allemand, Italien...",
+      "details": "Précisions complémentaires",
+      "detailsPlaceholder": "Contraintes techniques, intégrations, budget indicatif ou remarques...",
+      "name": "Nom",
+      "namePlaceholder": "Votre nom complet",
+      "company": "Entreprise",
+      "companyPlaceholder": "Nom de votre entreprise ou organisation",
+      "email": "Email",
+      "emailPlaceholder": "vous{'@'}entreprise.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+261 ...",
+      "country": "Pays",
+      "countryPlaceholder": "Madagascar, France...",
+      "successMessage": "Votre demande de devis a bien été envoyée. Notre équipe reviendra vers vous rapidement.",
+      "errors": {
+        "serviceRequired": "Veuillez sélectionner un service.",
+        "descriptionRequired": "Veuillez décrire votre projet.",
+        "languagesRequired": "Veuillez sélectionner au moins une langue.",
+        "otherLanguageRequired": "Veuillez préciser l'autre langue.",
+        "nameRequired": "Le nom est obligatoire.",
+        "companyRequired": "L'entreprise est obligatoire.",
+        "phoneRequired": "Le numéro téléphone est obligatoire.",
+        "emailRequired": "L'adresse e-mail est obligatoire.",
+        "emailInvalid": "Veuillez saisir une adresse e-mail valide.",
+        "phoneInvalidFormat": "Le numéro doit commencer par + suivi de l'indicatif pays et ne contenir que des chiffres (ex. : +261 34 00 000 00).",
+        "phoneMinLength": "Le numéro de téléphone doit contenir entre 8 et 15 chiffres.",
+        "submitError": "Une erreur est survenue lors de l'envoi. Veuillez réessayer."
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 <script setup>
 import { RouterLink } from 'vue-router';
 import { useI18n } from 'vue-i18n';
-import { Menu, Sun, Moon } from '@lucide/vue';
+import { Menu, Sun, Moon, Rocket } from '@lucide/vue';
 
 defineProps({
   isDarkTheme: {
@@ -65,7 +65,7 @@ function closeMobileMenu(event) {
       <!-- Liens desktop au centre -->
       <nav
         aria-label="Primary navigation"
-        class="navbar-center hidden lg:flex lg:shrink-0 justify-center"
+        class="navbar-center hidden lg:flex lg:shrink-0 items-center justify-center gap-3"
       >
         <ul class="menu menu-horizontal px-1 gap-2 text-base items-center flex-nowrap">
           <li v-for="item in navItems" :key="item.to" class="shrink-0">
@@ -78,10 +78,29 @@ function closeMobileMenu(event) {
             </RouterLink>
           </li>
         </ul>
+
+        <RouterLink
+          to="/devis"
+          class="btn btn-lg bg-[#633317] text-sm ml-6 hover:bg-[#7a3c18] text-white border-0 rounded-full px-4 gap-2 font-semibold whitespace-nowrap shrink-0 shadow-none"
+          active-class="ring-1 ring-white/80"
+        >
+          <Rocket class="w-4 h-4 shrink-0" />
+          <span>{{ t('about.ctaQuote') }}</span>
+        </RouterLink>
       </nav>
 
-      <!-- Thème + Drapeaux + Menu sandwich à droite -->
-      <div class="navbar-end lg:flex-1 lg:basis-0 shrink-0 justify-end gap-1 sm:gap-3">
+      <!-- Bouton mobile (icône seule) + Thème + Drapeaux + Menu sandwich à droite -->
+      <div class="navbar-end lg:flex-1 lg:basis-0 shrink-0 justify-end gap-1.5 sm:gap-3">
+        <RouterLink
+          to="/devis"
+          :aria-label="t('about.ctaQuote')"
+          :title="t('about.ctaQuote')"
+          class="btn btn-circle btn-md sm:btn-lg lg:hidden bg-[#633317] hover:bg-[#7a3c18] text-white border-0 shrink-0 shadow-none"
+          active-class="ring-2 ring-white/80"
+        >
+          <Rocket class="w-4 h-4 sm:w-5 sm:h-5" />
+        </RouterLink>
+
         <button
           type="button"
           class="btn btn-ghost btn-circle btn-sm sm:btn-md border-0 shadow-none shrink-0"

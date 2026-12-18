@@ -60,10 +60,17 @@
     "emailLabel": "Email",
     "phonesLabel": "Téléphones",
     "addressLabel": "Adresse",
-    "addressValue": "Madagascar"
+    "addressValue": "Antsirabe, Madagascar"
   },
-  "ourServiceTitle": "Nos services",
-  "ourServiceDesc": "Quatre domaines d'expertise pour couvrir l'ensemble de votre présence numérique.",
+  "solution": {
+    "team": {
+      "eyebrow": "Notre équipe",
+      "title": "Des experts derrière chaque solution",
+      "description": "De la stratégie au design, jusqu'au développement et au déploiement, notre équipe collabore étroitement avec la vôtre pour concevoir des solutions digitales fiables.",
+      "imageAlt": "L'équipe ARIA collaborant sur des solutions digitales",
+      "imageCaption": "Collaboration · Expertise · Livraison"
+    }
+  },
   "about": {
     "aboutUsTitle": "À propos de nous",
     "aboutUsDesc": "Votre partenaire digital de confiance",
@@ -129,6 +136,15 @@
       "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
       "submitError": "Une erreur est survenue lors de l'envoi. Veuillez réessayer.",
       "successMessage": "Votre message a bien été envoyé. Notre équipe vous répondra dès que possible."
+    },
+    "location": {
+      "eyebrow": "Notre ville",
+      "title": "Ancrés à Antsirabe",
+      "description": "Installés au cœur des Hautes Terres de Madagascar, nous accompagnons des entreprises locales et des partenaires à l'international.",
+      "cathedraleAlt": "Cathédrale Notre-Dame-de-la-Salette, Antsirabe",
+      "cathedraleCaption": "Cathédrale · Antsirabe",
+      "gareAlt": "Gare d'Antsirabe, Madagascar",
+      "gareCaption": "Gare · Antsirabe"
     }
   },
   "faqPage": {
@@ -515,7 +531,7 @@
     }
   },
   "quote": {
-    "title": "Demande de devis — ARIA",
+    "title": "Demande de devis",
     "description": "Décrivez votre projet digital, les langues cibles et vos coordonnées pour recevoir un devis personnalisé avec ARIA.",
     "badge": "Devis personnalisé",
     "heading": "Demander un devis",

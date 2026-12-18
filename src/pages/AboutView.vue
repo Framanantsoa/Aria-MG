@@ -17,6 +17,8 @@ import {
 } from '@lucide/vue';
 import SectionBlock from '../components/shared/SectionBlock.vue';
 import ReadyCard from '../components/shared/ReadyCard.vue';
+import AboutUsSection from '../components/about/AboutUsSection.vue';
+import ValueCard from '../components/about/ValueCard.vue';
 
 const { t } = useI18n();
 
@@ -25,31 +27,37 @@ const values = computed(() => [
     key: 'creativity',
     label: t('about.values.creativity'),
     icon: Sparkles,
+    image: '/images/creativity.webp',
   },
   {
     key: 'excellence',
     label: t('about.values.excellence'),
     icon: Award,
+    image: '/images/excellence.webp',
   },
   {
     key: 'proximity',
     label: t('about.values.proximity'),
     icon: Handshake,
+    image: '/images/proximity.webp',
   },
   {
     key: 'innovation',
     label: t('about.values.innovation'),
     icon: Lightbulb,
+    image: '/images/innovation.webp',
   },
   {
     key: 'transparency',
     label: t('about.values.transparency'),
     icon: ShieldCheck,
+    image: '/images/transparency.webp',
   },
   {
     key: 'commitment',
     label: t('about.values.commitment'),
     icon: HeartHandshake,
+    image: '/images/commitment.webp',
   },
 ]);
 </script>
@@ -57,53 +65,7 @@ const values = computed(() => [
 <template>
   <div>
     <!-- Section 1 : À propos de nous (Mission & Vision) -->
-    <SectionBlock
-      id="about-us"
-      class="min-h-[55dvh] lg:min-h-[60dvh] flex flex-col justify-center"
-      :title="t('about.aboutUsTitle')"
-      :description="t('about.aboutUsDesc')"
-      index="01"
-    >
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-        <!-- Notre mission -->
-        <article
-          class="card bg-base-100 border border-base-200 hover:border-[#f97316]/50 shadow-sm p-6 sm:p-8 flex flex-col justify-between gap-4 transition-colors"
-        >
-          <div class="space-y-3">
-            <div class="inline-flex items-center gap-2.5 text-[#c2410c]">
-              <span class="p-2.5 rounded-xl bg-[#f97316]/10 text-[#f97316]">
-                <Target class="w-5 h-5" />
-              </span>
-              <h3 class="text-lg sm:text-xl font-bold uppercase tracking-wide">
-                {{ t('about.missionTitle') }}
-              </h3>
-            </div>
-            <p class="text-sm sm:text-base opacity-80 leading-relaxed">
-              {{ t('about.missionDesc') }}
-            </p>
-          </div>
-        </article>
-
-        <!-- Notre vision -->
-        <article
-          class="card bg-base-100 border border-base-200 hover:border-[#f97316]/50 shadow-sm p-6 sm:p-8 flex flex-col justify-between gap-4 transition-colors"
-        >
-          <div class="space-y-3">
-            <div class="inline-flex items-center gap-2.5 text-[#c2410c]">
-              <span class="p-2.5 rounded-xl bg-[#f97316]/10 text-[#f97316]">
-                <Eye class="w-5 h-5" />
-              </span>
-              <h3 class="text-lg sm:text-xl font-bold uppercase tracking-wide">
-                {{ t('about.visionTitle') }}
-              </h3>
-            </div>
-            <p class="text-sm sm:text-base opacity-80 leading-relaxed">
-              {{ t('about.visionDesc') }}
-            </p>
-          </div>
-        </article>
-      </div>
-    </SectionBlock>
+    <AboutUsSection />
 
     <!-- Section 2 : Notre équipe -->
     <SectionBlock
@@ -177,18 +139,14 @@ const values = computed(() => [
       index="03"
     >
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-        <div
-          v-for="item in values"
+        <ValueCard
+          v-for="(item, idx) in values"
           :key="item.key"
-          class="card bg-base-100 border border-base-200 hover:border-[#f97316]/60 shadow-sm p-5 sm:p-6 flex flex-row items-center gap-4 transition-all duration-200"
-        >
-          <span class="p-3 rounded-xl bg-[#f97316]/10 text-[#f97316] shrink-0">
-            <component :is="item.icon" class="w-5 h-5" />
-          </span>
-          <span class="text-base sm:text-lg font-bold tracking-wide">
-            {{ item.label }}
-          </span>
-        </div>
+          :label="item.label"
+          :icon="item.icon"
+          :image="item.image"
+          :delay="idx * 70"
+        />
       </div>
     </SectionBlock>
 

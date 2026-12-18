@@ -1,6 +1,5 @@
 import HomeView from '../pages/HomeView.vue';
 import SolutionsView from '../pages/SolutionView.vue';
-import PlaceholderView from '../pages/PlaceholderView.vue';
 import AboutView from '../pages/AboutView.vue';
 import ContactView from '../pages/ContactView.vue';
 import FaqView from '../pages/FaqView.vue';

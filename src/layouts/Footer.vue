@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { RouterLink } from 'vue-router';
 import { useI18n } from 'vue-i18n';
+import { Mail } from '@lucide/vue';
 
 const { t } = useI18n();
 
@@ -61,6 +62,16 @@ const contactInfo = computed(() => ({
           >
             {{ t('footerSection.tagline') }}
           </p>
+
+          <div class="pt-1">
+            <RouterLink
+              to="/contacts"
+              class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#f97316] hover:text-[#ea580c] underline underline-offset-4 transition-colors"
+            >
+              <Mail class="w-4 h-4" />
+              <span>{{ t('about.ctaContact') }}</span>
+            </RouterLink>
+          </div>
         </div>
 
         <!-- Nos services (en tiret) -->

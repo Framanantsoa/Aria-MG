@@ -60,7 +60,16 @@
     "emailLabel": "Email",
     "phonesLabel": "Phone numbers",
     "addressLabel": "Address",
-    "addressValue": "Madagascar"
+    "addressValue": "Antsirabe, Madagascar"
+  },
+  "solution": {
+    "team": {
+      "eyebrow": "Our team",
+      "title": "People behind every solution",
+      "description": "From strategy and design to development and deployment, our team works closely with yours to build reliable digital solutions.",
+      "imageAlt": "ARIA team collaborating on digital solutions",
+      "imageCaption": "Collaboration · Expertise · Delivery"
+    }
   },
   "about": {
     "aboutUsTitle": "About",
@@ -81,7 +90,7 @@
     "valuesDesc": "The core principles guiding every project we deliver.",
     "values": {
       "creativity": "Creativity",
-      "excellence": "High standards",
+      "excellence": "Excellence",
       "proximity": "Proximity",
       "innovation": "Innovation",
       "transparency": "Transparency",
@@ -127,6 +136,15 @@
       "invalidEmail": "Please enter a valid email address.",
       "submitError": "An error occurred while sending your message. Please try again.",
       "successMessage": "Your message has been sent. We will get back to you shortly."
+    },
+    "location": {
+      "eyebrow": "Our city",
+      "title": "Rooted in Antsirabe",
+      "description": "Based in the heart of Madagascar's Highlands, we work with local businesses and international partners.",
+      "cathedraleAlt": "Notre-Dame-de-la-Salette Cathedral, Antsirabe",
+      "cathedraleCaption": "Cathedral · Antsirabe",
+      "gareAlt": "Antsirabe Railway Station, Madagascar",
+      "gareCaption": "Railway Station · Antsirabe"
     }
   },
   "faqPage": {
@@ -515,7 +533,7 @@
     }
   },
   "quote": {
-    "title": "Request a Quote — ARIA",
+    "title": "Request a Quote",
     "description": "Share your project scope, target languages, and contact details to get a tailored quote from ARIA.",
     "badge": "Tailored Quote",
     "heading": "Request a Quote",

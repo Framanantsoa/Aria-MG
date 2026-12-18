@@ -2,6 +2,7 @@
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { Mail, Phone, MapPin, Clock, MessageCircle } from '@lucide/vue';
+import ContactInfoItem from './ContactInfoItem.vue';
 
 const props = defineProps({
   email: {
@@ -32,7 +33,7 @@ const gmailComposeUrl = computed(
 
 <template>
   <aside
-    class="rounded-3xl bg-base-200/70 border border-base-300/70 p-6 sm:p-8 space-y-6"
+    class="rounded-3xl bg-base-200/70 border border-base-300/70 p-6 sm:p-8 flex flex-col gap-6"
   >
     <div>
       <h3 class="text-xl sm:text-2xl font-bold">
@@ -44,81 +45,50 @@ const gmailComposeUrl = computed(
     </div>
 
     <div class="space-y-5 text-sm sm:text-base">
-      <!-- Email -->
-      <div class="flex items-start gap-3.5">
-        <span class="p-2.5 rounded-xl bg-[#f97316]/15 text-[#f97316] shrink-0 mt-0.5">
-          <Mail class="w-4 h-4" />
-        </span>
-        <div>
-          <p class="text-xs font-bold uppercase tracking-wider opacity-65">
-            {{ t('contact.info.emailLabel') }}
-          </p>
-          <a
-            :href="gmailComposeUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-medium underline underline-offset-4 hover:text-[#f97316] transition-colors break-all"
-          >
-            {{ email }}
-          </a>
-        </div>
-      </div>
+      <ContactInfoItem
+        :icon="Mail"
+        :label="t('contact.info.emailLabel')"
+      >
+        <a
+          :href="gmailComposeUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium underline underline-offset-4 hover:text-[#f97316] transition-colors break-all inline-block mt-0.5"
+        >
+          {{ email }}
+        </a>
+      </ContactInfoItem>
 
-      <!-- Téléphones -->
-      <div class="flex items-start gap-3.5">
-        <span class="p-2.5 rounded-xl bg-[#f97316]/15 text-[#f97316] shrink-0 mt-0.5">
-          <Phone class="w-4 h-4" />
-        </span>
-        <div>
-          <p class="text-xs font-bold uppercase tracking-wider opacity-65">
-            {{ t('contact.info.phoneLabel') }}
-          </p>
-          <ul class="mt-0.5 space-y-1">
-            <li v-for="phone in phones" :key="phone">
-              <a
-                :href="`tel:${phone.replace(/\s+/g, '')}`"
-                class="font-medium hover:text-[#f97316] transition-colors"
-              >
-                {{ phone }}
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
+      <ContactInfoItem
+        :icon="Phone"
+        :label="t('contact.info.phoneLabel')"
+      >
+        <ul class="mt-0.5 space-y-1">
+          <li v-for="phone in phones" :key="phone">
+            <a
+              :href="`tel:${phone.replace(/\s+/g, '')}`"
+              class="font-medium hover:text-[#f97316] transition-colors"
+            >
+              {{ phone }}
+            </a>
+          </li>
+        </ul>
+      </ContactInfoItem>
 
-      <!-- Adresse -->
-      <div class="flex items-start gap-3.5">
-        <span class="p-2.5 rounded-xl bg-[#f97316]/15 text-[#f97316] shrink-0 mt-0.5">
-          <MapPin class="w-4 h-4" />
-        </span>
-        <div>
-          <p class="text-xs font-bold uppercase tracking-wider opacity-65">
-            {{ t('contact.info.addressLabel') }}
-          </p>
-          <p class="font-medium mt-0.5">
-            {{ t('contact.info.addressValue') }}
-          </p>
-        </div>
-      </div>
+      <ContactInfoItem
+        :icon="MapPin"
+        :label="t('contact.info.addressLabel')"
+        :value="t('contact.info.addressValue')"
+      />
 
-      <!-- Horaires -->
-      <div class="flex items-start gap-3.5">
-        <span class="p-2.5 rounded-xl bg-[#f97316]/15 text-[#f97316] shrink-0 mt-0.5">
-          <Clock class="w-4 h-4" />
-        </span>
-        <div>
-          <p class="text-xs font-bold uppercase tracking-wider opacity-65">
-            {{ t('contact.info.hoursLabel') }}
-          </p>
-          <p class="font-medium mt-0.5">
-            {{ t('contact.info.hoursValue') }}
-          </p>
-        </div>
-      </div>
+      <ContactInfoItem
+        :icon="Clock"
+        :label="t('contact.info.hoursLabel')"
+        :value="t('contact.info.hoursValue')"
+      />
     </div>
 
-    <!-- Bouton WhatsApp -->
-    <div class="pt-2 border-t border-base-300/70">
+    <div class="mt-auto pt-4 border-t border-base-300/70">
       <a
         :href="whatsappUrl"
         target="_blank"

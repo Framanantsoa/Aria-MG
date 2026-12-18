@@ -6,6 +6,7 @@ import { ChevronLeft, ChevronRight } from '@lucide/vue';
 import SectionBlock from '../components/shared/SectionBlock.vue';
 import ProjectCard from '../components/projects/ProjectCard.vue';
 import { useProjects, PROJECTS_PER_PAGE } from '../composables/useProjects';
+import ReadyCard from '../components/shared/ReadyCard.vue';
 
 const route = useRoute();
 const router = useRouter();
@@ -183,5 +184,7 @@ watch(currentPage, () => {
         </nav>
       </div>
     </SectionBlock>
+
+    <ReadyCard />
   </div>
 </template>

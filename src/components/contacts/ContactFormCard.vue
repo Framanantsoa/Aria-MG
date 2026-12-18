@@ -95,7 +95,7 @@ async function handleSubmit() {
     </div>
 
     <form class="mt-6 space-y-4" novalidate @submit.prevent="handleSubmit">
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-0">
         <FormField
           id="contact-name"
           v-model="form.name"
@@ -118,7 +118,7 @@ async function handleSubmit() {
         />
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-0">
         <FormField
           id="contact-email"
           v-model="form.email"

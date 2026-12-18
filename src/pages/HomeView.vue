@@ -16,6 +16,9 @@ import {
   testimonialsData,
 } from '../data/home';
 import ReadyCard from '../components/shared/ReadyCard.vue';
+import StatCard from '../components/home/StatCard.vue';
+import WhyAriaCard from '../components/home/WhyAriaCard.vue';
+import PartnersSection from '../components/home/PartnersSection.vue';
 
 const { t } = useI18n();
 
@@ -145,21 +148,15 @@ onBeforeUnmount(() => {
   <div>
     <!-- Section 1 (~90dvh) : Vidéo 16:9 à gauche, Hero de bienvenue à droite -->
     <section
-      class="w-full min-h-[90dvh] lg:h-[90dvh] border-b border-base-200 grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-8 px-4 py-6 sm:px-6 lg:px-10 lg:py-6"
-    >
+      class="w-full min-h-[90dvh] lg:h-[90dvh] border-b border-base-200 grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-8 px-4 py-6 sm:px-6 lg:px-10 lg:py-6">
       <HeroVideoStage src="/hero-back.mp4" />
 
       <HeroWelcomePanel @explore="scrollToProjects(85)" />
     </section>
 
     <!-- Section Selected projects -->
-    <SectionBlock
-      index="01"
-      id="projets"
-      ref="projectsSection"
-      :title="t('selectedProjectsTitle')"
-      :description="t('selectedProjectsDesc')"
-    >
+    <SectionBlock index="01" id="projets" ref="projectsSection" :title="t('selectedProjectsTitle')"
+      :description="t('selectedProjectsDesc')">
       <!-- Chargement -->
       <div v-if="loading" class="grid grid-cols-1 lg:grid-cols-3 gap-7">
         <div v-for="n in 3" :key="n" class="card bg-base-200 min-h-116 animate-pulse" />
@@ -168,30 +165,19 @@ onBeforeUnmount(() => {
       <!-- Erreur -->
       <div v-else-if="error" role="alert" class="alert alert-error">
         <span>{{ t('error') }} ({{ error }})</span>
-        <button
-          type="button"
-          class="btn btn-sm"
-          @click="fetchProjects({ force: true })"
-        >
+        <button type="button" class="btn btn-sm" @click="fetchProjects({ force: true })">
           {{ t('retry') }}
         </button>
       </div>
 
       <!-- Grille des 3 projets terminés aléatoires -->
       <div v-else class="grid grid-cols-1 lg:grid-cols-3 gap-7">
-        <ProjectCard
-          v-for="project in featuredCompletedProjects"
-          :key="project.id"
-          :project="project"
-        />
+        <ProjectCard v-for="project in featuredCompletedProjects" :key="project.id" :project="project" />
       </div>
 
       <!-- Bouton Voir plus en bas de section -->
       <div class="mt-12 flex justify-center">
-        <RouterLink
-          to="/realisations"
-          class="btn btn-outline btn-sm sm:btn-md gap-2"
-        >
+        <RouterLink to="/realisations" class="btn btn-outline btn-sm sm:btn-md gap-2">
           <span>{{ t('seeMore') }}</span>
           <ArrowRight class="w-4 h-4" />
         </RouterLink>
@@ -199,68 +185,53 @@ onBeforeUnmount(() => {
     </SectionBlock>
 
     <!-- Section Why ARIA -->
-    <SectionBlock
-      index="02"
-      id="why-aria"
-      :eyebrow="t('homePage.whyAria.eyebrow')"
-      :title="t('homePage.whyAria.title')"
-      :description="t('homePage.whyAria.description')"
-    >
+    <SectionBlock index="02" id="why-aria" :title="t('homePage.whyAria.title')"
+      :description="t('homePage.whyAria.description')">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <article
-          v-for="item in whyAriaData"
-          :key="item.id"
-          class="relative overflow-hidden rounded-2xl bg-base-100 border border-base-200 p-6 sm:p-7 shadow-xs flex flex-col gap-3"
-        >
-          <span
-            class="absolute inset-x-0 top-0 h-1"
-            :class="item.accent === 'secondary' ? 'bg-secondary' : 'bg-[#c2410c]'"
-          />
-          <span class="font-mono text-xs sm:text-sm tracking-widest text-[#c2410c]">
-            {{ item.code }}
-          </span>
-          <h3 class="text-lg sm:text-xl font-bold leading-snug">
-            {{ t(`${item.i18nKey}.title`) }}
-          </h3>
-          <p class="text-sm leading-relaxed opacity-80">
-            {{ t(`${item.i18nKey}.description`) }}
-          </p>
-        </article>
+        <WhyAriaCard v-for="(item, idx) in whyAriaData" :key="item.id" :code="item.code"
+          :title="t(`${item.i18nKey}.title`)" :description="t(`${item.i18nKey}.description`)" :accent="item.accent"
+          :delay-index="idx" />
       </div>
     </SectionBlock>
 
     <!-- Section Our method -->
-    <SectionBlock
-      index="03"
-      id="method"
-      :eyebrow="t('homePage.method.eyebrow')"
-      :title="t('homePage.method.title')"
-      :description="t('homePage.method.description')"
-    >
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
-        <article
-          v-for="step in methodStepsData"
-          :key="step.id"
-          class="rounded-2xl bg-base-100 border border-base-200 p-6 shadow-xs flex flex-col gap-3"
-        >
-          <span class="font-mono text-xs sm:text-sm tracking-widest text-[#c2410c]">
-            {{ step.code }}
-          </span>
-          <h3 class="text-base sm:text-lg font-bold leading-snug">
-            {{ t(`${step.i18nKey}.title`) }}
-          </h3>
-          <p class="text-sm leading-relaxed opacity-80">
-            {{ t(`${step.i18nKey}.description`) }}
-          </p>
-        </article>
-      </div>
+    <SectionBlock index="03" id="method" :title="t('homePage.method.title')"
+      :description="t('homePage.method.description')">
+      <ol class="relative grid grid-cols-1 lg:grid-cols-5 gap-y-6 lg:gap-y-0 lg:gap-x-5">
+        <li v-for="(step, idx) in methodStepsData" :key="step.id"
+          class="relative flex items-start gap-4 lg:flex-col lg:items-stretch lg:gap-5 group">
+          <!-- Connecteur vertical (mobile) -->
+          <span v-if="idx < methodStepsData.length - 1" aria-hidden="true"
+            class="lg:hidden absolute left-5 top-10 -bottom-6 w-0.5 bg-linear-to-b from-[#f97316] to-[#f97316]/20" />
+
+          <!-- Ligne de progression + pastille orange (haut sur desktop, gauche sur mobile) -->
+          <div class="relative flex items-center shrink-0 lg:w-full">
+            <div
+              class="relative z-10 w-10 h-10 rounded-full bg-[#f97316] text-white font-mono text-sm font-bold flex items-center justify-center shadow-md shadow-[#f97316]/25 ring-4 ring-base-100 shrink-0 transition-transform duration-200 group-hover:scale-105">
+              {{ idx + 1 }}
+            </div>
+
+            <!-- Connecteur horizontal (desktop) -->
+            <span v-if="idx < methodStepsData.length - 1" aria-hidden="true"
+              class="hidden lg:block h-0.5 flex-1 ml-3 -mr-5 bg-linear-to-r from-[#f97316]/70 to-[#f97316]/15" />
+          </div>
+
+          <!-- Carte détaillée -->
+          <article
+            class="flex-1 w-full rounded-2xl bg-base-100 border border-base-200 hover:border-[#f97316]/50 p-5 sm:p-6 shadow-xs hover:shadow-md transition-all duration-200 flex flex-col gap-2.5 lg:h-full">
+            <h3 class="text-base sm:text-lg font-bold leading-snug">
+              {{ t(`${step.i18nKey}.title`) }}
+            </h3>
+            <p class="text-sm leading-relaxed opacity-80">
+              {{ t(`${step.i18nKey}.description`) }}
+            </p>
+          </article>
+        </li>
+      </ol>
     </SectionBlock>
 
     <!-- Section ARIA in figures -->
-    <section
-      id="chiffres"
-      class="w-full bg-base-200/70 border-t border-base-200 py-16 sm:py-20 px-4 sm:px-6 lg:px-10"
-    >
+    <section id="chiffres" class="w-full bg-base-200/70 border-t border-base-200 py-16 sm:py-20 px-4 sm:px-6 lg:px-10">
       <div class="max-w-7xl mx-auto space-y-10">
         <div class="text-center space-y-2">
           <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#c2410c]">
@@ -272,99 +243,18 @@ onBeforeUnmount(() => {
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div
-            v-for="stat in statsData"
-            :key="stat.id"
-            class="rounded-2xl bg-base-100 border border-base-200 px-6 py-8 sm:py-10 shadow-xs flex flex-col items-center justify-center text-center gap-3"
-          >
-            <span
-              class="text-4xl sm:text-5xl font-extrabold tracking-tight"
-              :class="stat.highlight ? 'text-[#c2410c]' : ''"
-            >
-              {{ stat.value }}
-            </span>
-            <span class="text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] opacity-75 max-w-44 leading-snug">
-              {{ t(`${stat.i18nKey}.label`) }}
-            </span>
-          </div>
+          <StatCard v-for="stat in statsData" :key="stat.id" :value="stat.value" :label="t(`${stat.i18nKey}.label`)"
+            :highlight="stat.highlight" />
         </div>
       </div>
     </section>
 
-<!-- Section Clients (Right-to-Left Center-Spotlight Marquee, pauses & lifts on hover) -->
-    <section
-      id="clients"
-      class="w-full bg-base-100 border-t border-base-200 py-16 sm:py-20 overflow-hidden"
-    >
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 mb-12 text-center space-y-2">
-        <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#c2410c]">
-          {{ t('homePage.clients.eyebrow') }}
-        </p>
-        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
-          {{ t('homePage.clients.title') }}
-        </h2>
-      </div>
-
-      <div ref="stageRef" class="relative w-full py-3">
-        <!-- Subtle edge fade masks -->
-        <div
-          aria-hidden="true"
-          class="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-24 bg-linear-to-r from-base-100 to-transparent z-10"
-        />
-        <div
-          aria-hidden="true"
-          class="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-24 bg-linear-to-l from-base-100 to-transparent z-10"
-        />
-
-        <div class="clients-marquee flex w-max items-center gap-5 sm:gap-6 px-3">
-          <div
-            v-for="(client, idx) in clientsData"
-            :key="`a-${client.id}`"
-            :ref="(el) => { if (el) cardRefs[idx] = el; }"
-            tabindex="0"
-            class="client-card w-48 sm:w-56 h-24 sm:h-28 shrink-0 rounded-2xl border px-5 flex items-center justify-center transition-all duration-300 focus:outline-none"
-            :class="
-              spotlightIndex === idx
-                ? 'bg-[#362016] border-[#f97316]/55 scale-105 shadow-md opacity-100 z-2'
-                : 'bg-[#2A1810] border-[#42281c] scale-95 opacity-85'
-            "
-          >
-            <img
-              :src="client.logo"
-              :alt="client.name"
-              loading="lazy"
-              class="max-h-14 sm:max-h-16 w-auto max-w-full object-contain select-none"
-            />
-          </div>
-
-          <div
-            v-for="(client, idx) in clientsData"
-            :key="`b-${client.id}`"
-            :ref="(el) => { if (el) cardRefs[clientsData.length + idx] = el; }"
-            aria-hidden="true"
-            class="client-card w-48 sm:w-56 h-24 sm:h-28 shrink-0 rounded-2xl border px-5 flex items-center justify-center transition-all duration-300"
-            :class="
-              spotlightIndex === clientsData.length + idx
-                ? 'bg-[#362016] border-[#f97316]/55 scale-105 shadow-md opacity-100 z-2'
-                : 'bg-[#2A1810] border-[#42281c] scale-95 opacity-85'
-            "
-          >
-            <img
-              :src="client.logo"
-              :alt="client.name"
-              loading="lazy"
-              class="max-h-14 sm:max-h-16 w-auto max-w-full object-contain select-none"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- Section Clients (Right-to-Left) -->
+    <PartnersSection :clients="clientsData" />
 
     <!-- Section Testimonials -->
-    <section
-      id="temoignages"
-      class="w-full bg-base-200/60 border-t border-base-200 py-16 sm:py-20 px-4 sm:px-6 lg:px-10"
-    >
+    <section id="temoignages"
+      class="w-full bg-base-200/60 border-t border-base-200 py-16 sm:py-20 px-4 sm:px-6 lg:px-10">
       <div class="max-w-7xl mx-auto space-y-12">
         <div class="text-center space-y-3 max-w-2xl mx-auto">
           <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#c2410c]">
@@ -379,11 +269,8 @@ onBeforeUnmount(() => {
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7">
-          <article
-            v-for="item in testimonialsData"
-            :key="item.id"
-            class="rounded-3xl bg-base-100 border border-base-200 p-7 sm:p-8 shadow-xs flex flex-col justify-between gap-6"
-          >
+          <article v-for="item in testimonialsData" :key="item.id"
+            class="rounded-3xl bg-base-100 border border-base-200 p-7 sm:p-8 shadow-xs flex flex-col justify-between gap-6">
             <div class="space-y-4">
               <Quote class="w-7 h-7 text-[#c2410c]" />
               <blockquote class="text-sm sm:text-base leading-relaxed opacity-85">
@@ -392,14 +279,10 @@ onBeforeUnmount(() => {
             </div>
 
             <footer class="pt-5 border-t border-base-200/80 flex items-center gap-3.5">
-              <span
-                class="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm shrink-0"
-                :class="
-                  item.accent === 'blue'
-                    ? 'bg-blue-500/15 text-blue-600'
-                    : 'bg-[#f97316]/15 text-[#c2410c]'
-                "
-              >
+              <span class="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm shrink-0" :class="item.accent === 'blue'
+                ? 'bg-blue-500/15 text-blue-600'
+                : 'bg-[#f97316]/15 text-[#c2410c]'
+                ">
                 {{ item.initial }}
               </span>
               <div class="min-w-0">
@@ -425,6 +308,7 @@ onBeforeUnmount(() => {
   0% {
     transform: translate3d(0, 0, 0);
   }
+
   100% {
     transform: translate3d(-50%, 0, 0);
   }
